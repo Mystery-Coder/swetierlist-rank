@@ -109,6 +109,74 @@ function trackEvent(path: string) {
   }
 }
 
+function barColorFor(p: number): string {
+  return p >= 65 ? "#BEF264" : p >= 45 ? "#6EE7B7" : p >= 25 ? "#FCD34D" : "#71717A";
+}
+
+function truncateToWidth(ctx: CanvasRenderingContext2D, text: string, maxW: number): string {
+  let t = text;
+  while (t.length > 4 && ctx.measureText(t).width > maxW) t = t.slice(0, -1);
+  return t === text ? t : `${t}…`;
+}
+
+function wrapLines(
+  ctx: CanvasRenderingContext2D,
+  text: string,
+  maxW: number,
+  maxLines: number,
+): string[] {
+  const words = text.split(" ");
+  const lines: string[] = [];
+  let cur = "";
+  for (const w of words) {
+    const trial = cur ? `${cur} ${w}` : w;
+    if (cur && ctx.measureText(trial).width > maxW) {
+      lines.push(cur);
+      if (lines.length >= maxLines) {
+        lines[lines.length - 1] += "…";
+        return lines;
+      }
+      cur = w;
+    } else {
+      cur = trial;
+    }
+  }
+  if (cur) lines.push(cur);
+  return lines.slice(0, maxLines);
+}
+
+function drawLogoTile(
+  ctx: CanvasRenderingContext2D,
+  img: HTMLImageElement | null,
+  name: string,
+  x: number,
+  y: number,
+  size: number,
+) {
+  const r = Math.round(size * 0.22);
+  rr(ctx, x, y, size, size, r);
+  ctx.fillStyle = "#FFFFFF";
+  ctx.fill();
+  if (img) {
+    ctx.save();
+    rr(ctx, x, y, size, size, r);
+    ctx.clip();
+    const inner = size * 0.78;
+    const scale = Math.min(inner / img.width, inner / img.height);
+    const dw = img.width * scale;
+    const dh = img.height * scale;
+    ctx.drawImage(img, x + (size - dw) / 2, y + (size - dh) / 2, dw, dh);
+    ctx.restore();
+  } else {
+    ctx.fillStyle = "#27272A";
+    ctx.font = `700 ${Math.round(size * 0.48)}px 'Space Grotesk', sans-serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText(name.trim().charAt(0).toUpperCase() || "?", x + size / 2, y + size / 2 + 1);
+    ctx.textAlign = "left";
+  }
+}
+
 function readBase64(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -133,7 +201,7 @@ export default function Home() {
   const [dragOver, setDragOver] = useState(false);
   const [copied, setCopied] = useState(false);
   const [imgBusy, setImgBusy] = useState(false);
-  const [imgMsg, setImgMsg] = useState<"" | "copied" | "downloaded">("");
+  const [imgMsg, setImgMsg] = useState<"" | "copiedTop10" | "copiedFull" | "downloaded">("");
 
   const [query, setQuery] = useState("");
   const [sector, setSector] = useState("All sectors");
@@ -247,6 +315,50 @@ export default function Home() {
     }
   }
 
+  function drawTop10Row(
+    ctx: CanvasRenderingContext2D,
+    c: RankedCompany,
+    i: number,
+    y: number,
+    img: HTMLImageElement | null,
+    W: number,
+    PAD: number,
+  ) {
+    const rowH = 86;
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = i === 0 ? "#161B10" : "#121216";
+    rr(ctx, PAD, y, W - PAD * 2, rowH, 18);
+    ctx.fill();
+    ctx.strokeStyle = i === 0 ? "#33401F" : "#232328";
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    ctx.fillStyle = i === 0 ? "#BEF264" : "#71717A";
+    ctx.font = "700 36px 'Space Grotesk', sans-serif";
+    ctx.fillText(String(i + 1), PAD + 26, y + rowH / 2 + 2);
+    drawLogoTile(ctx, img, c.name, PAD + 84, y + 16, 54);
+    const tx = PAD + 84 + 54 + 20;
+    ctx.font = "600 28px Inter, sans-serif";
+    ctx.fillStyle = "#FAFAFA";
+    ctx.fillText(truncateToWidth(ctx, c.name, 520), tx, y + 34);
+    ctx.fillStyle = "#8E8E96";
+    ctx.font = "400 20px Inter, sans-serif";
+    ctx.fillText(`SWE #${c.rank} · Tier ${c.tier} · ${c.sector} · ${c.based}`, tx, y + 62);
+    const bx = W - PAD - 330;
+    const bw = 196;
+    const by = y + rowH / 2 - 5;
+    ctx.fillStyle = "#26262B";
+    rr(ctx, bx, by, bw, 10, 5);
+    ctx.fill();
+    ctx.fillStyle = barColorFor(c.percent);
+    rr(ctx, bx, by, Math.max(10, (bw * c.percent) / 100), 10, 5);
+    ctx.fill();
+    ctx.fillStyle = i === 0 ? "#D9F99D" : "#FAFAFA";
+    ctx.font = "700 30px 'Space Grotesk', sans-serif";
+    ctx.textAlign = "right";
+    ctx.fillText(`${c.percent.toFixed(1)}%`, W - PAD - 24, y + rowH / 2 + 2);
+    ctx.textAlign = "left";
+  }
+
   async function renderTop10Canvas(): Promise<HTMLCanvasElement> {
     const rows = result?.results.slice(0, 10) ?? [];
     const logos = await Promise.all(rows.map((c) => loadLogo(c.logo)));
@@ -293,79 +405,7 @@ export default function Home() {
     ctx.font = "400 25px Inter, sans-serif";
     ctx.fillText("Ranked against the Top 250 companies on SWE Tier List · Gemini Decision 1", PAD, titleY + 46);
 
-    const barColor = (p: number) =>
-      p >= 65 ? "#BEF264" : p >= 45 ? "#6EE7B7" : p >= 25 ? "#FCD34D" : "#71717A";
-
-    rows.forEach((c, i) => {
-      const y = PAD + headerH + i * (rowH + rowGap);
-      ctx.fillStyle = i === 0 ? "#161B10" : "#121216";
-      rr(ctx, PAD, y, W - PAD * 2, rowH, 18);
-      ctx.fill();
-      ctx.strokeStyle = i === 0 ? "#33401F" : "#232328";
-      ctx.lineWidth = 1.5;
-      ctx.stroke();
-
-      // Rank
-      ctx.fillStyle = i === 0 ? "#BEF264" : "#71717A";
-      ctx.font = "700 36px 'Space Grotesk', sans-serif";
-      ctx.textBaseline = "middle";
-      ctx.fillText(String(i + 1), PAD + 26, y + rowH / 2 + 2);
-
-      // Logo tile (white bg, contain; letter fallback)
-      const lx = PAD + 84;
-      const ly = y + 16;
-      const ls = 54;
-      rr(ctx, lx, ly, ls, ls, 12);
-      ctx.fillStyle = "#FFFFFF";
-      ctx.fill();
-      const img = logos[i];
-      if (img) {
-        ctx.save();
-        rr(ctx, lx, ly, ls, ls, 12);
-        ctx.clip();
-        const scale = Math.min(42 / img.width, 42 / img.height);
-        const dw = img.width * scale;
-        const dh = img.height * scale;
-        ctx.drawImage(img, lx + (ls - dw) / 2, ly + (ls - dh) / 2, dw, dh);
-        ctx.restore();
-      } else {
-        ctx.fillStyle = "#27272A";
-        ctx.font = "700 26px 'Space Grotesk', sans-serif";
-        ctx.textAlign = "center";
-        ctx.fillText(c.name.trim().charAt(0).toUpperCase() || "?", lx + ls / 2, ly + ls / 2 + 1);
-        ctx.textAlign = "left";
-      }
-
-      // Name + meta (truncate to fit)
-      const tx = lx + ls + 20;
-      let name = c.name;
-      ctx.font = "600 28px Inter, sans-serif";
-      while (name.length > 4 && ctx.measureText(name).width > 520) name = name.slice(0, -1);
-      if (name !== c.name) name += "…";
-      ctx.fillStyle = "#FAFAFA";
-      ctx.fillText(name, tx, y + 34);
-      ctx.fillStyle = "#8E8E96";
-      ctx.font = "400 20px Inter, sans-serif";
-      ctx.fillText(`SWE #${c.rank} · Tier ${c.tier} · ${c.sector} · ${c.based}`, tx, y + 62);
-
-      // Fit bar
-      const bx = W - PAD - 330;
-      const bw = 196;
-      const by = y + rowH / 2 - 5;
-      ctx.fillStyle = "#26262B";
-      rr(ctx, bx, by, bw, 10, 5);
-      ctx.fill();
-      ctx.fillStyle = barColor(c.percent);
-      rr(ctx, bx, by, Math.max(10, (bw * c.percent) / 100), 10, 5);
-      ctx.fill();
-
-      // Percent
-      ctx.fillStyle = i === 0 ? "#D9F99D" : "#FAFAFA";
-      ctx.font = "700 30px 'Space Grotesk', sans-serif";
-      ctx.textAlign = "right";
-      ctx.fillText(`${c.percent.toFixed(1)}%`, W - PAD - 24, y + rowH / 2 + 2);
-      ctx.textAlign = "left";
-    });
+    rows.forEach((c, i) => drawTop10Row(ctx, c, i, PAD + headerH + i * (rowH + rowGap), logos[i], W, PAD));
 
     // Footer
     ctx.fillStyle = "#63636B";
@@ -378,16 +418,16 @@ export default function Home() {
     return canvas;
   }
 
-  function downloadBlob(blob: Blob) {
+  function downloadBlob(blob: Blob, name = "my-top-10-fit.png") {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "my-top-10-fit.png";
+    a.download = name;
     a.click();
     URL.revokeObjectURL(url);
   }
 
-  function flashImgMsg(msg: "copied" | "downloaded") {
+  function flashImgMsg(msg: "copiedTop10" | "copiedFull" | "downloaded") {
     setImgMsg(msg);
     setTimeout(() => setImgMsg(""), 2600);
   }
@@ -401,7 +441,7 @@ export default function Home() {
       if (!blob) throw new Error("Could not render the image.");
       try {
         await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
-        flashImgMsg("copied");
+        flashImgMsg("copiedTop10");
         trackEvent("top10-image-copied");
       } catch {
         downloadBlob(blob);
@@ -415,17 +455,234 @@ export default function Home() {
     }
   }
 
-  async function downloadTop10AsImage() {
+  async function renderFullCardCanvas(): Promise<HTMLCanvasElement> {
+    const r = result;
+    if (!r) throw new Error("No ranking to render.");
+    const rows = r.results;
+    const top10 = rows.slice(0, 10);
+    const logos = await Promise.all(top10.map((c) => loadLogo(c.logo)));
+    const archEntriesFull = Object.entries(r.archetype.probabilities).sort((a, b) => b[1] - a[1]);
+
+    const W = 1240;
+    const PAD = 56;
+    const headerH = 158;
+    const tileH = 184;
+    const tileGap = 16;
+    const tileW = (W - PAD * 2 - tileGap * 3) / 4;
+    const archRowH = 36;
+    const topRowH = 86;
+    const topRowGap = 10;
+    const H =
+      PAD +
+      headerH +
+      tileH +
+      44 +
+      30 +
+      archEntriesFull.length * archRowH +
+      36 +
+      34 +
+      10 * (topRowH + topRowGap) +
+      20 +
+      58 +
+      PAD;
+
+    const canvas = document.createElement("canvas");
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) throw new Error("Canvas unavailable in this browser.");
+
+    ctx.fillStyle = "#0B0B0E";
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = "#26262B";
+    ctx.lineWidth = 2;
+    rr(ctx, 2, 2, W - 4, H - 4, 28);
+    ctx.stroke();
+    ctx.textBaseline = "middle";
+    ctx.textAlign = "left";
+
+    // Header
+    ctx.fillStyle = "#BEF264";
+    rr(ctx, PAD, PAD, 46, 46, 12);
+    ctx.fill();
+    ctx.fillStyle = "#09090B";
+    ctx.font = "700 25px 'Space Grotesk', sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("S↗", PAD + 23, PAD + 25);
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#F4F4F5";
+    ctx.font = "600 26px 'Space Grotesk', sans-serif";
+    ctx.fillText("SWE TIER RANK", PAD + 64, PAD + 24);
+    const titleY = PAD + 104;
+    ctx.fillStyle = "#FAFAFA";
+    ctx.font = "700 56px 'Space Grotesk', sans-serif";
+    ctx.fillText("My full fit ranking", PAD, titleY);
+    ctx.fillStyle = "#A1A1AA";
+    ctx.font = "400 25px Inter, sans-serif";
+    ctx.fillText(
+      `${r.source === "sample" ? "Sample resume" : "My resume"} · scored against the Top 250 on SWE Tier List · Gemini Decision 1`,
+      PAD,
+      titleY + 46,
+    );
+
+    const sectionTitle = (text: string, yy: number) => {
+      ctx.font = "600 30px 'Space Grotesk', sans-serif";
+      ctx.fillStyle = "#FAFAFA";
+      ctx.fillText(text, PAD, yy);
+    };
+    const tile = (x: number, title: string, first: boolean, tilesY: number) => {
+      ctx.fillStyle = first ? "#161B10" : "#121216";
+      rr(ctx, x, tilesY, tileW, tileH, 18);
+      ctx.fill();
+      ctx.strokeStyle = first ? "#33401F" : "#232328";
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+      ctx.font = "600 17px 'JetBrains Mono', monospace";
+      ctx.fillStyle = first ? "#D9F99D" : "#71717A";
+      ctx.fillText(title, x + 20, tilesY + 28);
+    };
+    const bar = (x: number, y: number, w: number, h: number, pct: number) => {
+      ctx.fillStyle = "#26262B";
+      rr(ctx, x, y, w, h, h / 2);
+      ctx.fill();
+      ctx.fillStyle = barColorFor(pct);
+      rr(ctx, x, y, Math.max(h, (w * pct) / 100), h, h / 2);
+      ctx.fill();
+    };
+
+    let y = PAD + headerH;
+    const top = rows[0];
+
+    // Summary tiles
+    tile(PAD, "TOP MATCH", true, y);
+    drawLogoTile(ctx, logos[0], top.name, PAD + 20, y + 52, 54);
+    ctx.font = "600 25px Inter, sans-serif";
+    ctx.fillStyle = "#FAFAFA";
+    wrapLines(ctx, truncateToWidth(ctx, top.name, 10000), tileW - 106, 2).forEach((line, li) => {
+      ctx.fillText(truncateToWidth(ctx, line, tileW - 106), PAD + 88, y + 66 + li * 28);
+    });
+    ctx.font = "700 38px 'Space Grotesk', sans-serif";
+    ctx.fillStyle = "#D9F99D";
+    ctx.fillText(`${top.percent.toFixed(1)}%`, PAD + 20, y + 150);
+    ctx.font = "400 18px Inter, sans-serif";
+    ctx.fillStyle = "#8E8E96";
+    ctx.fillText(`SWE #${top.rank} · Tier ${top.tier}`, PAD + 20, y + 172);
+
+    tile(PAD + (tileW + tileGap) * 1, "OVERALL STRENGTH", false, y);
+    {
+      const x = PAD + (tileW + tileGap) * 1;
+      ctx.font = "700 46px 'Space Grotesk', sans-serif";
+      ctx.fillStyle = "#FAFAFA";
+      ctx.fillText(`${r.overall.percent.toFixed(1)}%`, x + 20, y + 88);
+      bar(x + 20, y + 120, tileW - 40, 10, r.overall.percent);
+      ctx.font = "400 17px Inter, sans-serif";
+      ctx.fillStyle = "#8E8E96";
+      ctx.fillText(`${r.overall.score.toFixed(2)} / 4 expected score`, x + 20, y + 152);
+    }
+
+    tile(PAD + (tileW + tileGap) * 2, "BEST ARCHETYPE", false, y);
+    {
+      const x = PAD + (tileW + tileGap) * 2;
+      ctx.font = "600 27px Inter, sans-serif";
+      ctx.fillStyle = "#FAFAFA";
+      const label = ARCHETYPE_LABELS[r.archetype.choice] ?? r.archetype.choice;
+      wrapLines(ctx, label, tileW - 40, 2).forEach((line, li) => {
+        ctx.fillText(line, x + 20, y + 66 + li * 32);
+      });
+      ctx.font = "400 17px Inter, sans-serif";
+      ctx.fillStyle = "#8E8E96";
+      ctx.fillText(`${(r.archetype.confidence * 100).toFixed(0)}% confidence`, x + 20, y + 152);
+    }
+
+    tile(PAD + (tileW + tileGap) * 3, "SCREEN SIGNALS", false, y);
+    {
+      const x = PAD + (tileW + tileGap) * 3;
+      const signal = (label: string, val: number, gy: number) => {
+        ctx.font = "500 19px Inter, sans-serif";
+        ctx.fillStyle = "#E4E4E7";
+        ctx.fillText(label, x + 20, gy);
+        ctx.font = "600 19px 'JetBrains Mono', monospace";
+        ctx.textAlign = "right";
+        ctx.fillText(`${(val * 100).toFixed(0)}%`, x + tileW - 20, gy);
+        ctx.textAlign = "left";
+        bar(x + 20, gy + 14, tileW - 40, 9, val * 100);
+      };
+      signal("Passes screens", r.signals.interviewReady, y + 62);
+      signal("Elite signal", r.signals.eliteSignal, y + 124);
+    }
+    y += tileH + 44;
+
+    // Archetype probabilities
+    sectionTitle("Archetype probabilities", y + 15);
+    y += 30;
+    archEntriesFull.forEach(([key, p], i) => {
+      const ry = y + i * archRowH;
+      const chosen = key === r.archetype.choice;
+      ctx.font = chosen ? "600 22px Inter, sans-serif" : "400 22px Inter, sans-serif";
+      ctx.fillStyle = chosen ? "#FAFAFA" : "#A1A1AA";
+      ctx.fillText(truncateToWidth(ctx, ARCHETYPE_LABELS[key] ?? key, 360), PAD, ry + archRowH / 2);
+      bar(PAD + 392, ry + archRowH / 2 - 6, 504, 12, p * 100);
+      ctx.font = "600 22px Inter, sans-serif";
+      ctx.fillStyle = "#E4E4E7";
+      ctx.textAlign = "right";
+      ctx.fillText(`${(p * 100).toFixed(1)}%`, W - PAD - 24, ry + archRowH / 2);
+      ctx.textAlign = "left";
+    });
+    y += archEntriesFull.length * archRowH + 36;
+
+    // Top 10
+    sectionTitle("Top 10 fits", y + 17);
+    y += 34;
+    top10.forEach((c, i) => {
+      drawTop10Row(ctx, c, i, y + i * (topRowH + topRowGap), logos[i], W, PAD);
+    });
+    y += 10 * (topRowH + topRowGap) + 36;
+
+    // Footer
+    ctx.fillStyle = "#63636B";
+    ctx.font = "400 19px 'JetBrains Mono', monospace";
+    ctx.fillText(
+      "Scored by Gemini Decision 1 in one pass · 254 questions · Data: swetierlist.com Top 250",
+      PAD,
+      H - PAD + 6,
+    );
+    return canvas;
+  }
+
+  async function copyFullCardAsImage() {
     if (!result || imgBusy) return;
     setImgBusy(true);
     try {
-      const canvas = await renderTop10Canvas();
-      const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/png"));
+      const canvas = await renderFullCardCanvas();
+      const blob = await new Promise<Blob | null>((res) => canvas.toBlob(res, "image/png"));
       if (!blob) throw new Error("Could not render the image.");
-      downloadBlob(blob);
+      try {
+        await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+        flashImgMsg("copiedFull");
+        trackEvent("full-card-image-copied");
+      } catch {
+        downloadBlob(blob, "my-full-fit-ranking.png");
+        flashImgMsg("downloaded");
+      }
+    } catch {
+      setError("Could not create the full ranking image in this browser.");
+      setStatus("error");
+    } finally {
+      setImgBusy(false);
+    }
+  }
+
+  async function downloadFullCardAsImage() {
+    if (!result || imgBusy) return;
+    setImgBusy(true);
+    try {
+      const canvas = await renderFullCardCanvas();
+      const blob = await new Promise<Blob | null>((res) => canvas.toBlob(res, "image/png"));
+      if (!blob) throw new Error("Could not render the image.");
+      downloadBlob(blob, "my-full-fit-ranking.png");
       flashImgMsg("downloaded");
     } catch {
-      setError("Could not create the Top 10 image in this browser.");
+      setError("Could not create the full ranking image in this browser.");
       setStatus("error");
     } finally {
       setImgBusy(false);
@@ -635,18 +892,25 @@ export default function Home() {
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <button
-                  onClick={copyTop10AsImage}
+                  onClick={copyFullCardAsImage}
                   disabled={imgBusy}
                   className="rounded-full bg-lime-300 px-4 py-2 text-[13px] font-semibold text-zinc-950 transition hover:bg-lime-200 disabled:opacity-60"
                 >
-                  {imgBusy ? "Rendering…" : imgMsg === "copied" ? "Image copied ✓" : "Copy Top 10 as image"}
+                  {imgBusy ? "Rendering…" : imgMsg === "copiedFull" ? "Image copied ✓" : "Copy full card as image"}
                 </button>
                 <button
-                  onClick={downloadTop10AsImage}
+                  onClick={downloadFullCardAsImage}
                   disabled={imgBusy}
                   className="rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-[13px] font-medium transition hover:bg-white/10 disabled:opacity-60"
                 >
-                  PNG ↓
+                  Full PNG ↓
+                </button>
+                <button
+                  onClick={copyTop10AsImage}
+                  disabled={imgBusy}
+                  className="rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-[13px] font-medium transition hover:bg-white/10 disabled:opacity-60"
+                >
+                  {imgMsg === "copiedTop10" ? "Copied ✓" : "Copy Top 10 as image"}
                 </button>
                 <button
                   onClick={copyTop10}

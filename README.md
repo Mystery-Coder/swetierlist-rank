@@ -8,7 +8,9 @@ Upload a resume PDF and find out where you rank against the **Top 250 companies 
 - You drop in a resume PDF (or try the built-in sample resume), optionally noting a dream role/focus.
 - It returns a full fit ranking of all 250 companies: your top match, overall strength, best-fit
   engineering archetype, and two screen signals (likely to pass resume screens / elite S-tier signal).
-- Your Top 10 can be copied as text, copied as a shareable image, downloaded as PNG, or exported as CSV.
+- Your Top 10 can be copied as text or exported as CSV, and either the Top 10 or the full results
+  card (summary tiles, archetype probabilities, and Top 10) can be copied as a shareable image
+  or downloaded as PNG.
 - The full list is searchable and filterable by sector and tier, sortable by your fit or by SWE rank,
   with movement versus the SWE Tier List rank for every company.
 - The company data (rank, tier, sector, stage, HQ, valuation, logos) is refreshed weekly from
