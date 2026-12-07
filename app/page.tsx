@@ -66,6 +66,33 @@ function CompanyLogo({ c, size = "h-10 w-10" }: { c: RankedCompany | (typeof COM
   );
 }
 
+function rr(ctx: CanvasRenderingContext2D, x: number, y: number, w: number, h: number, r: number) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.arcTo(x + w, y, x + w, y + h, r);
+  ctx.arcTo(x + w, y + h, x, y + h, r);
+  ctx.arcTo(x, y + h, x, y, r);
+  ctx.arcTo(x, y, x + w, y, r);
+  ctx.closePath();
+}
+
+function loadLogo(url: string): Promise<HTMLImageElement | null> {
+  return new Promise((resolve) => {
+    const img = new Image();
+    img.crossOrigin = "anonymous";
+    const timer = setTimeout(() => resolve(null), 4000);
+    img.onload = () => {
+      clearTimeout(timer);
+      resolve(img);
+    };
+    img.onerror = () => {
+      clearTimeout(timer);
+      resolve(null);
+    };
+    img.src = url;
+  });
+}
+
 function readBase64(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -89,6 +116,8 @@ export default function Home() {
   const [elapsed, setElapsed] = useState(0);
   const [dragOver, setDragOver] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [imgBusy, setImgBusy] = useState(false);
+  const [imgMsg, setImgMsg] = useState<"" | "copied" | "downloaded">("");
 
   const [query, setQuery] = useState("");
   const [sector, setSector] = useState("All sectors");
@@ -198,6 +227,190 @@ export default function Home() {
       setTimeout(() => setCopied(false), 2000);
     } catch {
       /* clipboard unavailable */
+    }
+  }
+
+  async function renderTop10Canvas(): Promise<HTMLCanvasElement> {
+    const rows = result?.results.slice(0, 10) ?? [];
+    const logos = await Promise.all(rows.map((c) => loadLogo(c.logo)));
+    const W = 1240;
+    const PAD = 56;
+    const rowH = 86;
+    const rowGap = 10;
+    const headerH = 158;
+    const footerH = 58;
+    const H = PAD + headerH + rows.length * (rowH + rowGap) + footerH + PAD;
+    const canvas = document.createElement("canvas");
+    canvas.width = W;
+    canvas.height = H;
+    const ctx = canvas.getContext("2d");
+    if (!ctx) throw new Error("Canvas unavailable in this browser.");
+
+    ctx.fillStyle = "#0B0B0E";
+    ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = "#26262B";
+    ctx.lineWidth = 2;
+    rr(ctx, 2, 2, W - 4, H - 4, 28);
+    ctx.stroke();
+
+    // Header badge + wordmark
+    ctx.fillStyle = "#BEF264";
+    rr(ctx, PAD, PAD, 46, 46, 12);
+    ctx.fill();
+    ctx.fillStyle = "#09090B";
+    ctx.font = "700 25px 'Space Grotesk', sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("S↗", PAD + 23, PAD + 25);
+    ctx.textAlign = "left";
+    ctx.fillStyle = "#F4F4F5";
+    ctx.font = "600 26px 'Space Grotesk', sans-serif";
+    ctx.fillText("SWE TIER RANK", PAD + 64, PAD + 24);
+
+    // Title + subtitle
+    const titleY = PAD + 104;
+    ctx.fillStyle = "#FAFAFA";
+    ctx.font = "700 56px 'Space Grotesk', sans-serif";
+    ctx.fillText("My Top 10 fits", PAD, titleY);
+    ctx.fillStyle = "#A1A1AA";
+    ctx.font = "400 25px Inter, sans-serif";
+    ctx.fillText("Ranked against the Top 250 companies on SWE Tier List · Gemini Decision 1", PAD, titleY + 46);
+
+    const barColor = (p: number) =>
+      p >= 65 ? "#BEF264" : p >= 45 ? "#6EE7B7" : p >= 25 ? "#FCD34D" : "#71717A";
+
+    rows.forEach((c, i) => {
+      const y = PAD + headerH + i * (rowH + rowGap);
+      ctx.fillStyle = i === 0 ? "#161B10" : "#121216";
+      rr(ctx, PAD, y, W - PAD * 2, rowH, 18);
+      ctx.fill();
+      ctx.strokeStyle = i === 0 ? "#33401F" : "#232328";
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
+
+      // Rank
+      ctx.fillStyle = i === 0 ? "#BEF264" : "#71717A";
+      ctx.font = "700 36px 'Space Grotesk', sans-serif";
+      ctx.textBaseline = "middle";
+      ctx.fillText(String(i + 1), PAD + 26, y + rowH / 2 + 2);
+
+      // Logo tile (white bg, contain; letter fallback)
+      const lx = PAD + 84;
+      const ly = y + 16;
+      const ls = 54;
+      rr(ctx, lx, ly, ls, ls, 12);
+      ctx.fillStyle = "#FFFFFF";
+      ctx.fill();
+      const img = logos[i];
+      if (img) {
+        ctx.save();
+        rr(ctx, lx, ly, ls, ls, 12);
+        ctx.clip();
+        const scale = Math.min(42 / img.width, 42 / img.height);
+        const dw = img.width * scale;
+        const dh = img.height * scale;
+        ctx.drawImage(img, lx + (ls - dw) / 2, ly + (ls - dh) / 2, dw, dh);
+        ctx.restore();
+      } else {
+        ctx.fillStyle = "#27272A";
+        ctx.font = "700 26px 'Space Grotesk', sans-serif";
+        ctx.textAlign = "center";
+        ctx.fillText(c.name.trim().charAt(0).toUpperCase() || "?", lx + ls / 2, ly + ls / 2 + 1);
+        ctx.textAlign = "left";
+      }
+
+      // Name + meta (truncate to fit)
+      const tx = lx + ls + 20;
+      let name = c.name;
+      ctx.font = "600 28px Inter, sans-serif";
+      while (name.length > 4 && ctx.measureText(name).width > 520) name = name.slice(0, -1);
+      if (name !== c.name) name += "…";
+      ctx.fillStyle = "#FAFAFA";
+      ctx.fillText(name, tx, y + 34);
+      ctx.fillStyle = "#8E8E96";
+      ctx.font = "400 20px Inter, sans-serif";
+      ctx.fillText(`SWE #${c.rank} · Tier ${c.tier} · ${c.sector} · ${c.based}`, tx, y + 62);
+
+      // Fit bar
+      const bx = W - PAD - 330;
+      const bw = 196;
+      const by = y + rowH / 2 - 5;
+      ctx.fillStyle = "#26262B";
+      rr(ctx, bx, by, bw, 10, 5);
+      ctx.fill();
+      ctx.fillStyle = barColor(c.percent);
+      rr(ctx, bx, by, Math.max(10, (bw * c.percent) / 100), 10, 5);
+      ctx.fill();
+
+      // Percent
+      ctx.fillStyle = i === 0 ? "#D9F99D" : "#FAFAFA";
+      ctx.font = "700 30px 'Space Grotesk', sans-serif";
+      ctx.textAlign = "right";
+      ctx.fillText(`${c.percent.toFixed(1)}%`, W - PAD - 24, y + rowH / 2 + 2);
+      ctx.textAlign = "left";
+    });
+
+    // Footer
+    ctx.fillStyle = "#63636B";
+    ctx.font = "400 19px 'JetBrains Mono', monospace";
+    ctx.fillText(
+      "Scored by Gemini Decision 1 in one pass · 254 questions · Data: swetierlist.com Top 250",
+      PAD,
+      H - PAD + 6,
+    );
+    return canvas;
+  }
+
+  function downloadBlob(blob: Blob) {
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "my-top-10-fit.png";
+    a.click();
+    URL.revokeObjectURL(url);
+  }
+
+  function flashImgMsg(msg: "copied" | "downloaded") {
+    setImgMsg(msg);
+    setTimeout(() => setImgMsg(""), 2600);
+  }
+
+  async function copyTop10AsImage() {
+    if (!result || imgBusy) return;
+    setImgBusy(true);
+    try {
+      const canvas = await renderTop10Canvas();
+      const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/png"));
+      if (!blob) throw new Error("Could not render the image.");
+      try {
+        await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
+        flashImgMsg("copied");
+      } catch {
+        downloadBlob(blob);
+        flashImgMsg("downloaded");
+      }
+    } catch {
+      setError("Could not create the Top 10 image in this browser.");
+      setStatus("error");
+    } finally {
+      setImgBusy(false);
+    }
+  }
+
+  async function downloadTop10AsImage() {
+    if (!result || imgBusy) return;
+    setImgBusy(true);
+    try {
+      const canvas = await renderTop10Canvas();
+      const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/png"));
+      if (!blob) throw new Error("Could not render the image.");
+      downloadBlob(blob);
+      flashImgMsg("downloaded");
+    } catch {
+      setError("Could not create the Top 10 image in this browser.");
+      setStatus("error");
+    } finally {
+      setImgBusy(false);
     }
   }
 
@@ -404,6 +617,20 @@ export default function Home() {
               </div>
               <div className="flex flex-wrap items-center gap-2">
                 <button
+                  onClick={copyTop10AsImage}
+                  disabled={imgBusy}
+                  className="rounded-full bg-lime-300 px-4 py-2 text-[13px] font-semibold text-zinc-950 transition hover:bg-lime-200 disabled:opacity-60"
+                >
+                  {imgBusy ? "Rendering…" : imgMsg === "copied" ? "Image copied ✓" : "Copy Top 10 as image"}
+                </button>
+                <button
+                  onClick={downloadTop10AsImage}
+                  disabled={imgBusy}
+                  className="rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-[13px] font-medium transition hover:bg-white/10 disabled:opacity-60"
+                >
+                  PNG ↓
+                </button>
+                <button
                   onClick={copyTop10}
                   className="rounded-full border border-white/15 bg-white/[0.04] px-4 py-2 text-[13px] font-medium transition hover:bg-white/10"
                 >
@@ -415,6 +642,9 @@ export default function Home() {
                 >
                   Download CSV
                 </button>
+                {imgMsg === "downloaded" && (
+                  <span className="font-mono text-[11px] text-lime-300">PNG downloaded ✓</span>
+                )}
               </div>
             </div>
 
