@@ -19,7 +19,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$25B"
+  "valuation": "—"
  },
  {
   "rank": 3,
@@ -63,7 +63,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "East Setauket",
-  "valuation": "$30B"
+  "valuation": "—"
  },
  {
   "rank": 7,
@@ -74,7 +74,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Miami",
-  "valuation": "$50B"
+  "valuation": "—"
  },
  {
   "rank": 8,
@@ -85,7 +85,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$10B"
+  "valuation": "—"
  },
  {
   "rank": 9,
@@ -96,7 +96,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Amsterdam",
-  "valuation": "$8B"
+  "valuation": "—"
  },
  {
   "rank": 10,
@@ -140,7 +140,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$15B"
+  "valuation": "—"
  },
  {
   "rank": 14,
@@ -184,7 +184,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "London",
-  "valuation": "$12B"
+  "valuation": "—"
  },
  {
   "rank": 18,
@@ -195,7 +195,7 @@
   "sector": "Fintech",
   "stage": "Private",
   "based": "Remote",
-  "valuation": "$9B"
+  "valuation": "$14.8B"
  },
  {
   "rank": 19,
@@ -206,7 +206,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 20,
@@ -228,7 +228,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$1.5B"
+  "valuation": "—"
  },
  {
   "rank": 22,
@@ -239,7 +239,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$8B"
+  "valuation": "—"
  },
  {
   "rank": 23,
@@ -250,7 +250,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Stamford",
-  "valuation": "$35B"
+  "valuation": "—"
  },
  {
   "rank": 24,
@@ -261,7 +261,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Bala Cynwyd",
-  "valuation": "$15B"
+  "valuation": "—"
  },
  {
   "rank": 25,
@@ -272,7 +272,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$25B"
+  "valuation": "—"
  },
  {
   "rank": 26,
@@ -283,7 +283,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Irvine",
-  "valuation": "$2B"
+  "valuation": "—"
  },
  {
   "rank": 27,
@@ -294,7 +294,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Amsterdam",
-  "valuation": "$6B"
+  "valuation": "—"
  },
  {
   "rank": 28,
@@ -316,7 +316,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$2B"
+  "valuation": "—"
  },
  {
   "rank": 30,
@@ -327,7 +327,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$3B"
+  "valuation": "—"
  },
  {
   "rank": 31,
@@ -360,7 +360,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Boston",
-  "valuation": "$10B"
+  "valuation": "—"
  },
  {
   "rank": 34,
@@ -371,7 +371,7 @@
   "sector": "AI",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$6.2B"
+  "valuation": "$6B"
  },
  {
   "rank": 35,
@@ -415,7 +415,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$3B"
+  "valuation": "—"
  },
  {
   "rank": 39,
@@ -459,7 +459,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Greenwich",
-  "valuation": "$12B"
+  "valuation": "—"
  },
  {
   "rank": 43,
@@ -470,7 +470,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Westport",
-  "valuation": "$20B"
+  "valuation": "—"
  },
  {
   "rank": 44,
@@ -481,7 +481,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$6B"
+  "valuation": "—"
  },
  {
   "rank": 45,
@@ -525,7 +525,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "London",
-  "valuation": "$4B"
+  "valuation": "—"
  },
  {
   "rank": 49,
@@ -558,7 +558,7 @@
   "sector": "AI",
   "stage": "Early",
   "based": "New York",
-  "valuation": "$400M"
+  "valuation": "—"
  },
  {
   "rank": 52,
@@ -591,7 +591,7 @@
   "sector": "AI",
   "stage": "Growth",
   "based": "San Francisco",
-  "valuation": "$500M"
+  "valuation": "—"
  },
  {
   "rank": 55,
@@ -613,7 +613,7 @@
   "sector": "AI",
   "stage": "Private",
   "based": "San Francisco",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 57,
@@ -646,7 +646,7 @@
   "sector": "AI",
   "stage": "Private",
   "based": "San Francisco",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 60,
@@ -712,7 +712,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "London",
-  "valuation": "$5B"
+  "valuation": "—"
  },
  {
   "rank": 66,
@@ -745,7 +745,7 @@
   "sector": "AI",
   "stage": "Growth",
   "based": "Paris",
-  "valuation": "$4.5B"
+  "valuation": "$3.5B"
  },
  {
   "rank": 69,
@@ -800,7 +800,7 @@
   "sector": "AI",
   "stage": "Growth",
   "based": "Menlo Park",
-  "valuation": "$7.5B"
+  "valuation": "—"
  },
  {
   "rank": 74,
@@ -822,7 +822,7 @@
   "sector": "Hardware",
   "stage": "Early",
   "based": "Mountain View",
-  "valuation": "$4.7B"
+  "valuation": "—"
  },
  {
   "rank": 76,
@@ -833,7 +833,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Berkeley",
-  "valuation": "$2B"
+  "valuation": "—"
  },
  {
   "rank": 77,
@@ -844,7 +844,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$15B"
+  "valuation": "—"
  },
  {
   "rank": 78,
@@ -899,7 +899,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$1.2B"
+  "valuation": "—"
  },
  {
   "rank": 83,
@@ -910,7 +910,7 @@
   "sector": "Developer Tools",
   "stage": "Growth",
   "based": "San Francisco",
-  "valuation": "$2.2B"
+  "valuation": "—"
  },
  {
   "rank": 84,
@@ -1009,7 +1009,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$2B"
+  "valuation": "—"
  },
  {
   "rank": 93,
@@ -1020,7 +1020,7 @@
   "sector": "Enterprise",
   "stage": "Early",
   "based": "San Francisco",
-  "valuation": "$200M"
+  "valuation": "—"
  },
  {
   "rank": 94,
@@ -1075,7 +1075,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$3B"
+  "valuation": "—"
  },
  {
   "rank": 99,
@@ -1273,7 +1273,7 @@
   "sector": "AI",
   "stage": "Early",
   "based": "San Francisco",
-  "valuation": "$300M"
+  "valuation": "—"
  },
  {
   "rank": 117,
@@ -1295,7 +1295,7 @@
   "sector": "Hardware",
   "stage": "Growth",
   "based": "Austin",
-  "valuation": "$9.6B"
+  "valuation": "$9B"
  },
  {
   "rank": 119,
@@ -1306,7 +1306,7 @@
   "sector": "AI",
   "stage": "Growth",
   "based": "Toronto",
-  "valuation": "$1.1B"
+  "valuation": "—"
  },
  {
   "rank": 120,
@@ -1350,7 +1350,7 @@
   "sector": "AI",
   "stage": "Private",
   "based": "San Francisco",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 124,
@@ -1405,7 +1405,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 129,
@@ -1438,7 +1438,7 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Chicago",
-  "valuation": "$1.5B"
+  "valuation": "—"
  },
  {
   "rank": 132,
@@ -1548,7 +1548,7 @@
   "sector": "Data & Infra",
   "stage": "Private",
   "based": "San Francisco",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 142,
@@ -1636,7 +1636,7 @@
   "sector": "Gaming",
   "stage": "Private",
   "based": "Bellevue",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 150,
@@ -1680,7 +1680,7 @@
   "sector": "AI",
   "stage": "Early",
   "based": "San Francisco",
-  "valuation": "$60M"
+  "valuation": "—"
  },
  {
   "rank": 154,
@@ -1702,7 +1702,7 @@
   "sector": "AI",
   "stage": "Late stage",
   "based": "New York",
-  "valuation": "$27.5B"
+  "valuation": "$25B"
  },
  {
   "rank": 156,
@@ -1768,7 +1768,7 @@
   "sector": "Data & Infra",
   "stage": "Private",
   "based": "Ottawa",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 162,
@@ -1889,7 +1889,7 @@
   "sector": "Developer Tools",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$350M"
+  "valuation": "—"
  },
  {
   "rank": 173,
@@ -1911,7 +1911,7 @@
   "sector": "Developer Tools",
   "stage": "Private",
   "based": "San Francisco",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 175,
@@ -1955,7 +1955,7 @@
   "sector": "Enterprise",
   "stage": "Private",
   "based": "London",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 179,
@@ -2010,7 +2010,7 @@
   "sector": "Developer Tools",
   "stage": "Private",
   "based": "San Francisco",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 184,
@@ -2021,7 +2021,7 @@
   "sector": "AI",
   "stage": "Late stage",
   "based": "Sunnyvale",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 185,
@@ -2043,7 +2043,7 @@
   "sector": "AI",
   "stage": "Private",
   "based": "Toronto",
-  "valuation": "$500M"
+  "valuation": "—"
  },
  {
   "rank": 187,
@@ -2065,7 +2065,7 @@
   "sector": "Developer Tools",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$1B"
+  "valuation": "—"
  },
  {
   "rank": 189,
@@ -2109,7 +2109,7 @@
   "sector": "Banking",
   "stage": "Private",
   "based": "New York",
-  "valuation": "$60B"
+  "valuation": "—"
  },
  {
   "rank": 193,
@@ -2142,7 +2142,7 @@
   "sector": "AI",
   "stage": "Early",
   "based": "San Francisco",
-  "valuation": "$300M"
+  "valuation": "—"
  },
  {
   "rank": 196,
@@ -2362,7 +2362,7 @@
   "sector": "Enterprise",
   "stage": "Early",
   "based": "New York",
-  "valuation": "$150M"
+  "valuation": "—"
  },
  {
   "rank": 216,
@@ -2439,7 +2439,7 @@
   "sector": "AI",
   "stage": "Early",
   "based": "New York",
-  "valuation": "$120M"
+  "valuation": "—"
  },
  {
   "rank": 223,
@@ -2637,7 +2637,7 @@
   "sector": "Developer Tools",
   "stage": "Early",
   "based": "San Francisco",
-  "valuation": "$350M"
+  "valuation": "—"
  },
  {
   "rank": 241,
@@ -2703,7 +2703,7 @@
   "sector": "Hardware",
   "stage": "Growth",
   "based": "San Francisco",
-  "valuation": "$2B"
+  "valuation": "—"
  },
  {
   "rank": 247,
