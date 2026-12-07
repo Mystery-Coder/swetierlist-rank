@@ -1,0 +1,40 @@
+name: Update Top 250 companies
+
+# SWE Tier List rankings move daily; refresh data/companies.json weekly
+# (and on demand via the Actions tab -> "Run workflow").
+on:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-companies
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Scrape Top 250 from swetierlist.com
+        run: node scripts/scrape-companies.mjs
+
+      - name: Commit if rankings changed
+        run: |
+          if git diff --quiet -- data/companies.json; then
+            echo "No ranking changes this week."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/companies.json
+          git commit -m "chore: weekly Top 250 refresh from swetierlist.com"
+          git push

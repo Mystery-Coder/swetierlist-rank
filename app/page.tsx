@@ -93,6 +93,22 @@ function loadLogo(url: string): Promise<HTMLImageElement | null> {
   });
 }
 
+declare global {
+  interface Window {
+    goatcounter?: {
+      count: (vars?: Record<string, string | boolean>) => void;
+    };
+  }
+}
+
+function trackEvent(path: string) {
+  try {
+    window.goatcounter?.count({ path, event: true });
+  } catch {
+    /* analytics unavailable */
+  }
+}
+
 function readBase64(file: File): Promise<string> {
   return new Promise((resolve, reject) => {
     const reader = new FileReader();
@@ -192,6 +208,7 @@ export default function Home() {
       const data = await res.json().catch(() => ({ error: "Unexpected response from server." }));
       if (!res.ok) throw new Error(data.error ?? `Request failed (${res.status}).`);
       setResult(data as RankResponse);
+      trackEvent("rank-completed");
       setStatus("done");
       setTimeout(() => resultsRef.current?.scrollIntoView({ behavior: "smooth", block: "start" }), 80);
     } catch (e) {
@@ -385,6 +402,7 @@ export default function Home() {
       try {
         await navigator.clipboard.write([new ClipboardItem({ "image/png": blob })]);
         flashImgMsg("copied");
+        trackEvent("top10-image-copied");
       } catch {
         downloadBlob(blob);
         flashImgMsg("downloaded");

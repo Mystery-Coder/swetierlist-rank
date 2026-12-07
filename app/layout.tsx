@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Space_Grotesk, Inter, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -26,6 +27,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const goatCode = process.env.NEXT_PUBLIC_GOATCOUNTER_CODE?.trim();
   return (
     <html
       lang="en"
@@ -33,6 +35,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col bg-[#09090b] text-zinc-100">
         {children}
+        {goatCode ? (
+          <Script
+            src="https://gc.zgo.at/count.js"
+            data-goatcounter={`https://${goatCode}.goatcounter.com/count`}
+            strategy="afterInteractive"
+          />
+        ) : null}
       </body>
     </html>
   );
