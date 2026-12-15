@@ -46,13 +46,13 @@
  {
   "rank": 5,
   "tier": "S",
-  "slug": "citadel-securities",
-  "name": "Citadel Securities",
-  "logo": "https://swetierlist.com/logos/sm/citadel-securities-81753dec.webp",
+  "slug": "hudson-river-trading",
+  "name": "Hudson River Trading",
+  "logo": "https://swetierlist.com/logos/sm/hudson-river-trading-81c94504.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "Miami",
-  "valuation": "$22B"
+  "based": "New York",
+  "valuation": "—"
  },
  {
   "rank": 6,
@@ -68,28 +68,6 @@
  {
   "rank": 7,
   "tier": "S",
-  "slug": "citadel",
-  "name": "Citadel",
-  "logo": "https://swetierlist.com/logos/sm/citadel-llc-46cde772.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Miami",
-  "valuation": "—"
- },
- {
-  "rank": 8,
-  "tier": "S",
-  "slug": "hudson-river-trading",
-  "name": "Hudson River Trading",
-  "logo": "https://swetierlist.com/logos/sm/hudson-river-trading-81c94504.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "New York",
-  "valuation": "—"
- },
- {
-  "rank": 9,
-  "tier": "S",
   "slug": "optiver",
   "name": "Optiver",
   "logo": "https://swetierlist.com/logos/sm/optiver-0443927b.webp",
@@ -99,15 +77,37 @@
   "valuation": "—"
  },
  {
+  "rank": 8,
+  "tier": "S",
+  "slug": "citadel-securities",
+  "name": "Citadel Securities",
+  "logo": "https://swetierlist.com/logos/sm/citadel-securities-81753dec.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Miami",
+  "valuation": "$22B"
+ },
+ {
+  "rank": 9,
+  "tier": "S",
+  "slug": "thinking-machines-lab",
+  "name": "Thinking Machines Lab",
+  "logo": "https://swetierlist.com/logos/sm/thinkingmachinesai-6479dd4f.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "San Francisco",
+  "valuation": "$12B"
+ },
+ {
   "rank": 10,
   "tier": "S",
-  "slug": "modal",
-  "name": "Modal",
-  "logo": "https://swetierlist.com/logos/sm/modal-labs-55723d92.webp",
-  "sector": "Data & Infra",
-  "stage": "Growth",
-  "based": "New York",
-  "valuation": "$15.8B"
+  "slug": "citadel",
+  "name": "Citadel",
+  "logo": "https://swetierlist.com/logos/sm/citadel-llc-46cde772.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Miami",
+  "valuation": "—"
  },
  {
   "rank": 11,
@@ -123,13 +123,13 @@
  {
   "rank": 12,
   "tier": "S",
-  "slug": "thinking-machines-lab",
-  "name": "Thinking Machines Lab",
-  "logo": "https://swetierlist.com/logos/sm/thinkingmachinesai-6479dd4f.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "San Francisco",
-  "valuation": "$12B"
+  "slug": "modal",
+  "name": "Modal",
+  "logo": "https://swetierlist.com/logos/sm/modal-labs-55723d92.webp",
+  "sector": "Data & Infra",
+  "stage": "Growth",
+  "based": "New York",
+  "valuation": "$15.8B"
  },
  {
   "rank": 13,
@@ -156,17 +156,6 @@
  {
   "rank": 15,
   "tier": "S",
-  "slug": "flapping-airplanes",
-  "name": "Flapping Airplanes",
-  "logo": "https://swetierlist.com/logos/sm/flapping-airplanes-c0e67520.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "San Francisco",
-  "valuation": "$6B"
- },
- {
-  "rank": 16,
-  "tier": "S",
   "slug": "etched",
   "name": "Etched",
   "logo": "https://swetierlist.com/logos/sm/etched-ai-9b427866.webp",
@@ -176,29 +165,18 @@
   "valuation": "$21B"
  },
  {
+  "rank": 16,
+  "tier": "S",
+  "slug": "flapping-airplanes",
+  "name": "Flapping Airplanes",
+  "logo": "https://swetierlist.com/logos/sm/flapping-airplanes-c0e67520.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "San Francisco",
+  "valuation": "$6B"
+ },
+ {
   "rank": 17,
-  "tier": "S",
-  "slug": "xtx-markets",
-  "name": "XTX Markets",
-  "logo": "https://swetierlist.com/logos/sm/xtx-markets-3398eb97.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
- },
- {
-  "rank": 18,
-  "tier": "S",
-  "slug": "hyperliquid",
-  "name": "Hyperliquid",
-  "logo": "https://swetierlist.com/logos/sm/hyperliquid-28d78024.webp",
-  "sector": "Fintech",
-  "stage": "Private",
-  "based": "Remote",
-  "valuation": "$14.8B"
- },
- {
-  "rank": 19,
   "tier": "S",
   "slug": "radix-trading",
   "name": "Radix Trading",
@@ -209,29 +187,18 @@
   "valuation": "—"
  },
  {
-  "rank": 20,
+  "rank": 18,
   "tier": "S",
-  "slug": "physical-intelligence",
-  "name": "Physical Intelligence",
-  "logo": "https://swetierlist.com/logos/sm/physical-intelligence-89192f91.webp",
-  "sector": "AI",
-  "stage": "Growth",
-  "based": "San Francisco",
-  "valuation": "$5.6B"
- },
- {
-  "rank": 21,
-  "tier": "S",
-  "slug": "five-rings",
-  "name": "Five Rings",
-  "logo": "https://swetierlist.com/logos/sm/fiverings-73bb92b0.webp",
-  "sector": "Trading",
+  "slug": "hyperliquid",
+  "name": "Hyperliquid",
+  "logo": "https://swetierlist.com/logos/sm/hyperliquid-28d78024.webp",
+  "sector": "Fintech",
   "stage": "Private",
-  "based": "New York",
-  "valuation": "—"
+  "based": "Singapore",
+  "valuation": "$14.8B"
  },
  {
-  "rank": 22,
+  "rank": 19,
   "tier": "S",
   "slug": "two-sigma",
   "name": "Two Sigma",
@@ -242,19 +209,41 @@
   "valuation": "—"
  },
  {
-  "rank": 23,
+  "rank": 20,
   "tier": "S",
-  "slug": "point72",
-  "name": "Point72",
-  "logo": "https://swetierlist.com/logos/sm/point72-asset-management-l-p-48c07c4d.webp",
+  "slug": "xtx-markets",
+  "name": "XTX Markets",
+  "logo": "https://swetierlist.com/logos/sm/xtx-markets-3398eb97.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "Stamford",
+  "based": "London",
   "valuation": "—"
  },
  {
-  "rank": 24,
-  "tier": "A",
+  "rank": 21,
+  "tier": "S",
+  "slug": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "logo": "https://swetierlist.com/logos/sm/physical-intelligence-89192f91.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$5.6B"
+ },
+ {
+  "rank": 22,
+  "tier": "S",
+  "slug": "five-rings",
+  "name": "Five Rings",
+  "logo": "https://swetierlist.com/logos/sm/fiverings-73bb92b0.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "New York",
+  "valuation": "—"
+ },
+ {
+  "rank": 23,
+  "tier": "S",
   "slug": "sig",
   "name": "SIG",
   "logo": "https://swetierlist.com/logos/sm/susquehanna-international-group-8f9992c4.webp",
@@ -264,29 +253,7 @@
   "valuation": "—"
  },
  {
-  "rank": 25,
-  "tier": "A",
-  "slug": "d-e-shaw",
-  "name": "D. E. Shaw",
-  "logo": "https://swetierlist.com/logos/sm/d--e--shaw---co-515b433a.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "New York",
-  "valuation": "—"
- },
- {
-  "rank": 26,
-  "tier": "A",
-  "slug": "tgs-management",
-  "name": "TGS Management",
-  "logo": "https://swetierlist.com/logos/sm/tgs-management-company-llc-bb24c10e.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Irvine",
-  "valuation": "—"
- },
- {
-  "rank": 27,
+  "rank": 24,
   "tier": "A",
   "slug": "imc-trading",
   "name": "IMC Trading",
@@ -294,6 +261,39 @@
   "sector": "Trading",
   "stage": "Private",
   "based": "Amsterdam",
+  "valuation": "—"
+ },
+ {
+  "rank": 25,
+  "tier": "A",
+  "slug": "point72",
+  "name": "Point72",
+  "logo": "https://swetierlist.com/logos/sm/point72-asset-management-l-p-48c07c4d.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Stamford",
+  "valuation": "—"
+ },
+ {
+  "rank": 26,
+  "tier": "A",
+  "slug": "headlands",
+  "name": "Headlands",
+  "logo": "https://swetierlist.com/logos/sm/headlands-technologies-llc-53f88802.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Chicago",
+  "valuation": "—"
+ },
+ {
+  "rank": 27,
+  "tier": "A",
+  "slug": "tgs-management",
+  "name": "TGS Management",
+  "logo": "https://swetierlist.com/logos/sm/tgs-management-company-llc-bb24c10e.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Irvine",
   "valuation": "—"
  },
  {
@@ -310,23 +310,23 @@
  {
   "rank": 29,
   "tier": "A",
-  "slug": "headlands",
-  "name": "Headlands",
-  "logo": "https://swetierlist.com/logos/sm/headlands-technologies-llc-53f88802.webp",
+  "slug": "d-e-shaw",
+  "name": "D. E. Shaw",
+  "logo": "https://swetierlist.com/logos/sm/d--e--shaw---co-515b433a.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "Chicago",
+  "based": "New York",
   "valuation": "—"
  },
  {
   "rank": 30,
   "tier": "A",
-  "slug": "pdt-partners",
-  "name": "PDT Partners",
-  "logo": "https://swetierlist.com/logos/sm/pdt-partners-llc-e756b7f1.webp",
+  "slug": "arrowstreet-capital",
+  "name": "Arrowstreet Capital",
+  "logo": "https://swetierlist.com/logos/sm/arrowstreet-capital-1a27ffc7.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "New York",
+  "based": "Boston",
   "valuation": "—"
  },
  {
@@ -343,6 +343,17 @@
  {
   "rank": 32,
   "tier": "A",
+  "slug": "pdt-partners",
+  "name": "PDT Partners",
+  "logo": "https://swetierlist.com/logos/sm/pdt-partners-llc-e756b7f1.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "New York",
+  "valuation": "—"
+ },
+ {
+  "rank": 33,
+  "tier": "A",
   "slug": "moonshot-ai",
   "name": "Moonshot AI",
   "logo": "https://swetierlist.com/logos/sm/moonshot-ai-d4d5f18e.webp",
@@ -350,17 +361,6 @@
   "stage": "Late stage",
   "based": "Beijing",
   "valuation": "$50B"
- },
- {
-  "rank": 33,
-  "tier": "A",
-  "slug": "arrowstreet-capital",
-  "name": "Arrowstreet Capital",
-  "logo": "https://swetierlist.com/logos/sm/arrowstreet-capital-1a27ffc7.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Boston",
-  "valuation": "—"
  },
  {
   "rank": 34,
@@ -376,39 +376,6 @@
  {
   "rank": 35,
   "tier": "A",
-  "slug": "applied-intuition",
-  "name": "Applied Intuition",
-  "logo": "https://swetierlist.com/logos/sm/applied-intuition-inc-0725b633.webp",
-  "sector": "Hardware",
-  "stage": "Late stage",
-  "based": "Sunnyvale",
-  "valuation": "$15B"
- },
- {
-  "rank": 36,
-  "tier": "A",
-  "slug": "polymarket",
-  "name": "Polymarket",
-  "logo": "https://swetierlist.com/logos/sm/polymarket-576a53f0.webp",
-  "sector": "Fintech",
-  "stage": "Late stage",
-  "based": "New York",
-  "valuation": "$21B"
- },
- {
-  "rank": 37,
-  "tier": "A",
-  "slug": "ramp",
-  "name": "Ramp",
-  "logo": "https://swetierlist.com/logos/sm/ramp-921ef5fa.webp",
-  "sector": "Fintech",
-  "stage": "Late stage",
-  "based": "New York",
-  "valuation": "$60B"
- },
- {
-  "rank": 38,
-  "tier": "A",
   "slug": "tower-research-capital",
   "name": "Tower Research Capital",
   "logo": "https://swetierlist.com/logos/sm/tower-research-capital-d05bef0e.webp",
@@ -418,18 +385,18 @@
   "valuation": "—"
  },
  {
-  "rank": 39,
+  "rank": 36,
   "tier": "A",
-  "slug": "waymo",
-  "name": "Waymo",
-  "logo": "https://swetierlist.com/logos/sm/waymo-3e79c251.webp",
+  "slug": "applied-intuition",
+  "name": "Applied Intuition",
+  "logo": "https://swetierlist.com/logos/sm/applied-intuition-inc-0725b633.webp",
   "sector": "Hardware",
-  "stage": "Subsidiary",
-  "based": "Mountain View",
-  "valuation": "$126B"
+  "stage": "Late stage",
+  "based": "Sunnyvale",
+  "valuation": "$15B"
  },
  {
-  "rank": 40,
+  "rank": 37,
   "tier": "A",
   "slug": "databricks",
   "name": "Databricks",
@@ -440,18 +407,40 @@
   "valuation": "$190B"
  },
  {
-  "rank": 41,
+  "rank": 38,
   "tier": "A",
   "slug": "snowflake",
   "name": "Snowflake",
   "logo": "https://swetierlist.com/logos/sm/snowflake-computing-e1d942c1.webp",
   "sector": "Data & Infra",
   "stage": "Public",
-  "based": "Remote",
+  "based": "San Mateo",
   "valuation": "$103B"
  },
  {
-  "rank": 42,
+  "rank": 39,
+  "tier": "A",
+  "slug": "ramp",
+  "name": "Ramp",
+  "logo": "https://swetierlist.com/logos/sm/ramp-921ef5fa.webp",
+  "sector": "Fintech",
+  "stage": "Late stage",
+  "based": "New York",
+  "valuation": "$60B"
+ },
+ {
+  "rank": 40,
+  "tier": "A",
+  "slug": "polymarket",
+  "name": "Polymarket",
+  "logo": "https://swetierlist.com/logos/sm/polymarket-576a53f0.webp",
+  "sector": "Fintech",
+  "stage": "Late stage",
+  "based": "New York",
+  "valuation": "$21B"
+ },
+ {
+  "rank": 41,
   "tier": "A",
   "slug": "aqr-capital-management",
   "name": "AQR Capital Management",
@@ -462,7 +451,7 @@
   "valuation": "—"
  },
  {
-  "rank": 43,
+  "rank": 42,
   "tier": "A",
   "slug": "bridgewater-associates",
   "name": "Bridgewater Associates",
@@ -473,7 +462,7 @@
   "valuation": "—"
  },
  {
-  "rank": 44,
+  "rank": 43,
   "tier": "A",
   "slug": "drw",
   "name": "DRW",
@@ -484,51 +473,7 @@
   "valuation": "—"
  },
  {
-  "rank": 45,
-  "tier": "A",
-  "slug": "kalshi",
-  "name": "Kalshi",
-  "logo": "https://swetierlist.com/logos/sm/kalshi-22a84782.webp",
-  "sector": "Fintech",
-  "stage": "Late stage",
-  "based": "New York",
-  "valuation": "$40B"
- },
- {
-  "rank": 46,
-  "tier": "A",
-  "slug": "whop",
-  "name": "Whop",
-  "logo": "https://swetierlist.com/logos/sm/whop-io-8f88f4d6.webp",
-  "sector": "Consumer",
-  "stage": "Growth",
-  "based": "Palo Alto",
-  "valuation": "$5.1B"
- },
- {
-  "rank": 47,
-  "tier": "A",
-  "slug": "palantir",
-  "name": "Palantir",
-  "logo": "https://swetierlist.com/logos/sm/palantir-technologies-d7bb4459.webp",
-  "sector": "Data & Infra",
-  "stage": "Public",
-  "based": "Miami",
-  "valuation": "$429B"
- },
- {
-  "rank": 48,
-  "tier": "A",
-  "slug": "quadrature-capital",
-  "name": "Quadrature Capital",
-  "logo": "https://swetierlist.com/logos/sm/quadrature-capital-01887035.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
- },
- {
-  "rank": 49,
+  "rank": 44,
   "tier": "A",
   "slug": "vercel",
   "name": "Vercel",
@@ -539,7 +484,40 @@
   "valuation": "$9.3B"
  },
  {
-  "rank": 50,
+  "rank": 45,
+  "tier": "A",
+  "slug": "quadrature-capital",
+  "name": "Quadrature Capital",
+  "logo": "https://swetierlist.com/logos/sm/quadrature-capital-01887035.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "London",
+  "valuation": "—"
+ },
+ {
+  "rank": 46,
+  "tier": "A",
+  "slug": "palantir",
+  "name": "Palantir",
+  "logo": "https://swetierlist.com/logos/sm/palantir-technologies-d7bb4459.webp",
+  "sector": "Data & Infra",
+  "stage": "Public",
+  "based": "Miami",
+  "valuation": "$429B"
+ },
+ {
+  "rank": 47,
+  "tier": "A",
+  "slug": "waymo",
+  "name": "Waymo",
+  "logo": "https://swetierlist.com/logos/sm/waymo-3e79c251.webp",
+  "sector": "Hardware",
+  "stage": "Subsidiary",
+  "based": "Mountain View",
+  "valuation": "$126B"
+ },
+ {
+  "rank": 48,
   "tier": "A",
   "slug": "inferact",
   "name": "Inferact",
@@ -548,6 +526,28 @@
   "stage": "Early",
   "based": "San Francisco",
   "valuation": "$800M"
+ },
+ {
+  "rank": 49,
+  "tier": "A",
+  "slug": "kalshi",
+  "name": "Kalshi",
+  "logo": "https://swetierlist.com/logos/sm/kalshi-22a84782.webp",
+  "sector": "Fintech",
+  "stage": "Late stage",
+  "based": "New York",
+  "valuation": "$40B"
+ },
+ {
+  "rank": 50,
+  "tier": "A",
+  "slug": "thrive-holdings",
+  "name": "Thrive Holdings",
+  "logo": "https://swetierlist.com/logos/sm/thrive-holdings-5dc131dc.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "New York",
+  "valuation": "$12B"
  },
  {
   "rank": 51,
@@ -563,27 +563,16 @@
  {
   "rank": 52,
   "tier": "A",
-  "slug": "stripe",
-  "name": "Stripe",
-  "logo": "https://swetierlist.com/logos/sm/stripe-cd41bcc2.webp",
-  "sector": "Fintech",
-  "stage": "Late stage",
-  "based": "South San Francisco",
-  "valuation": "$159B"
+  "slug": "mercor",
+  "name": "Mercor",
+  "logo": "https://swetierlist.com/logos/sm/mercor-ai-219c97c4.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$20B"
  },
  {
   "rank": 53,
-  "tier": "A",
-  "slug": "baseten",
-  "name": "Baseten",
-  "logo": "https://swetierlist.com/logos/sm/baseten-392022ce.webp",
-  "sector": "Data & Infra",
-  "stage": "Late stage",
-  "based": "San Francisco",
-  "valuation": "$30B"
- },
- {
-  "rank": 54,
   "tier": "A",
   "slug": "recursive",
   "name": "Recursive",
@@ -594,106 +583,40 @@
   "valuation": "—"
  },
  {
+  "rank": 54,
+  "tier": "A",
+  "slug": "whop",
+  "name": "Whop",
+  "logo": "https://swetierlist.com/logos/sm/whop-io-8f88f4d6.webp",
+  "sector": "Consumer",
+  "stage": "Growth",
+  "based": "Palo Alto",
+  "valuation": "$5.1B"
+ },
+ {
   "rank": 55,
   "tier": "A",
-  "slug": "mercor",
-  "name": "Mercor",
-  "logo": "https://swetierlist.com/logos/sm/mercor-ai-219c97c4.webp",
-  "sector": "AI",
-  "stage": "Growth",
-  "based": "San Francisco",
-  "valuation": "$20B"
+  "slug": "datadog",
+  "name": "Datadog",
+  "logo": "https://swetierlist.com/logos/sm/datadog-4b0314d6.webp",
+  "sector": "Data & Infra",
+  "stage": "Public",
+  "based": "New York",
+  "valuation": "$67.3B"
  },
  {
   "rank": 56,
   "tier": "A",
-  "slug": "long-lake",
-  "name": "Long Lake",
-  "logo": "https://swetierlist.com/logos/sm/llmh-ef4bfa1c.webp",
-  "sector": "AI",
-  "stage": "Private",
+  "slug": "baseten",
+  "name": "Baseten",
+  "logo": "https://swetierlist.com/logos/sm/baseten-392022ce.webp",
+  "sector": "Data & Infra",
+  "stage": "Late stage",
   "based": "San Francisco",
-  "valuation": "—"
+  "valuation": "$30B"
  },
  {
   "rank": 57,
-  "tier": "A",
-  "slug": "thrive-holdings",
-  "name": "Thrive Holdings",
-  "logo": "https://swetierlist.com/logos/sm/thrive-holdings-5dc131dc.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "New York",
-  "valuation": "$12B"
- },
- {
-  "rank": 58,
-  "tier": "A",
-  "slug": "netflix",
-  "name": "Netflix",
-  "logo": "https://swetierlist.com/logos/sm/netflix-00ab6cf3.webp",
-  "sector": "Big Tech",
-  "stage": "Public",
-  "based": "Los Gatos",
-  "valuation": "$238B"
- },
- {
-  "rank": 59,
-  "tier": "A",
-  "slug": "surge-ai",
-  "name": "Surge AI",
-  "logo": "https://swetierlist.com/logos/sm/surge-ai-18328c15.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "San Francisco",
-  "valuation": "—"
- },
- {
-  "rank": 60,
-  "tier": "A",
-  "slug": "anduril",
-  "name": "Anduril",
-  "logo": "https://swetierlist.com/logos/sm/anduril-9369685f.webp",
-  "sector": "Defense & Space",
-  "stage": "Late stage",
-  "based": "Orange County",
-  "valuation": "$90B"
- },
- {
-  "rank": 61,
-  "tier": "A",
-  "slug": "harmonic",
-  "name": "Harmonic",
-  "logo": "https://swetierlist.com/logos/sm/harmonic-7e3e4ca5.webp",
-  "sector": "AI",
-  "stage": "Early",
-  "based": "Palo Alto",
-  "valuation": "$1.4B"
- },
- {
-  "rank": 62,
-  "tier": "A",
-  "slug": "google",
-  "name": "Google",
-  "logo": "https://swetierlist.com/logos/sm/google-eeb7baf2.webp",
-  "sector": "Big Tech",
-  "stage": "Public",
-  "based": "Mountain View",
-  "valuation": "$3.46T"
- },
- {
-  "rank": 63,
-  "tier": "A",
-  "slug": "apple",
-  "name": "Apple",
-  "logo": "https://swetierlist.com/logos/sm/apple-1b580a72.webp",
-  "sector": "Big Tech",
-  "stage": "Public",
-  "based": "Cupertino",
-  "valuation": "$5.03T"
- },
- {
-  "rank": 64,
   "tier": "A",
   "slug": "meta",
   "name": "Meta",
@@ -704,18 +627,40 @@
   "valuation": "$1.6T"
  },
  {
-  "rank": 65,
+  "rank": 58,
   "tier": "A",
-  "slug": "g-research",
-  "name": "G-Research",
-  "logo": "https://swetierlist.com/logos/sm/g-research-16a3dbae.webp",
-  "sector": "Trading",
+  "slug": "long-lake",
+  "name": "Long Lake",
+  "logo": "https://swetierlist.com/logos/sm/llmh-ef4bfa1c.webp",
+  "sector": "AI",
   "stage": "Private",
-  "based": "London",
+  "based": "San Francisco",
   "valuation": "—"
  },
  {
-  "rank": 66,
+  "rank": 59,
+  "tier": "A",
+  "slug": "google",
+  "name": "Google",
+  "logo": "https://swetierlist.com/logos/sm/google-eeb7baf2.webp",
+  "sector": "Big Tech",
+  "stage": "Public",
+  "based": "Mountain View",
+  "valuation": "$3.46T"
+ },
+ {
+  "rank": 60,
+  "tier": "A",
+  "slug": "stripe",
+  "name": "Stripe",
+  "logo": "https://swetierlist.com/logos/sm/stripe-cd41bcc2.webp",
+  "sector": "Fintech",
+  "stage": "Late stage",
+  "based": "South San Francisco",
+  "valuation": "$159B"
+ },
+ {
+  "rank": 61,
   "tier": "A",
   "slug": "nvidia",
   "name": "NVIDIA",
@@ -726,7 +671,18 @@
   "valuation": "$3.35T"
  },
  {
-  "rank": 67,
+  "rank": 62,
+  "tier": "A",
+  "slug": "anduril",
+  "name": "Anduril",
+  "logo": "https://swetierlist.com/logos/sm/anduril-9369685f.webp",
+  "sector": "Defense & Space",
+  "stage": "Late stage",
+  "based": "Costa Mesa",
+  "valuation": "$90B"
+ },
+ {
+  "rank": 63,
   "tier": "A",
   "slug": "virtu-financial",
   "name": "Virtu Financial",
@@ -735,6 +691,50 @@
   "stage": "Public",
   "based": "New York",
   "valuation": "$13.2B"
+ },
+ {
+  "rank": 64,
+  "tier": "A",
+  "slug": "harmonic",
+  "name": "Harmonic",
+  "logo": "https://swetierlist.com/logos/sm/harmonic-7e3e4ca5.webp",
+  "sector": "AI",
+  "stage": "Early",
+  "based": "Palo Alto",
+  "valuation": "$1.4B"
+ },
+ {
+  "rank": 65,
+  "tier": "A",
+  "slug": "apple",
+  "name": "Apple",
+  "logo": "https://swetierlist.com/logos/sm/apple-1b580a72.webp",
+  "sector": "Big Tech",
+  "stage": "Public",
+  "based": "Cupertino",
+  "valuation": "$5.03T"
+ },
+ {
+  "rank": 66,
+  "tier": "A",
+  "slug": "netflix",
+  "name": "Netflix",
+  "logo": "https://swetierlist.com/logos/sm/netflix-00ab6cf3.webp",
+  "sector": "Big Tech",
+  "stage": "Public",
+  "based": "Los Gatos",
+  "valuation": "$238B"
+ },
+ {
+  "rank": 67,
+  "tier": "A",
+  "slug": "ineffable-intelligence",
+  "name": "Ineffable Intelligence",
+  "logo": "https://swetierlist.com/logos/sm/ineffable-intelligence-384d6434.webp",
+  "sector": "AI",
+  "stage": "Early",
+  "based": "London",
+  "valuation": "$5.1B"
  },
  {
   "rank": 68,
@@ -750,28 +750,6 @@
  {
   "rank": 69,
   "tier": "A",
-  "slug": "fireworks-ai",
-  "name": "Fireworks AI",
-  "logo": "https://swetierlist.com/logos/sm/fireworks-ai-47721a00.webp",
-  "sector": "Data & Infra",
-  "stage": "Late stage",
-  "based": "San Mateo",
-  "valuation": "$17.5B"
- },
- {
-  "rank": 70,
-  "tier": "A",
-  "slug": "millennium",
-  "name": "Millennium",
-  "logo": "https://swetierlist.com/logos/sm/millennium-partners-4633883b.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "New York",
-  "valuation": "$14B"
- },
- {
-  "rank": 71,
-  "tier": "A",
   "slug": "aquatic-capital",
   "name": "Aquatic Capital",
   "logo": "https://swetierlist.com/logos/sm/aquatic-capital-b6afbcd7.webp",
@@ -781,18 +759,7 @@
   "valuation": "—"
  },
  {
-  "rank": 72,
-  "tier": "A",
-  "slug": "ineffable-intelligence",
-  "name": "Ineffable Intelligence",
-  "logo": "https://swetierlist.com/logos/sm/ineffable-intelligence-384d6434.webp",
-  "sector": "AI",
-  "stage": "Early",
-  "based": "London",
-  "valuation": "$5.1B"
- },
- {
-  "rank": 73,
+  "rank": 70,
   "tier": "A",
   "slug": "periodic-labs",
   "name": "Periodic Labs",
@@ -803,14 +770,47 @@
   "valuation": "—"
  },
  {
+  "rank": 71,
+  "tier": "A",
+  "slug": "prime-intellect",
+  "name": "Prime Intellect",
+  "logo": "https://swetierlist.com/logos/sm/primeintellect-ai-6faaeb75.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$1B"
+ },
+ {
+  "rank": 72,
+  "tier": "A",
+  "slug": "fireworks-ai",
+  "name": "Fireworks AI",
+  "logo": "https://swetierlist.com/logos/sm/fireworks-ai-47721a00.webp",
+  "sector": "Data & Infra",
+  "stage": "Late stage",
+  "based": "San Mateo",
+  "valuation": "$17.5B"
+ },
+ {
+  "rank": 73,
+  "tier": "A",
+  "slug": "surge-ai",
+  "name": "Surge AI",
+  "logo": "https://swetierlist.com/logos/sm/surge-ai-18328c15.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "San Francisco",
+  "valuation": "—"
+ },
+ {
   "rank": 74,
   "tier": "A",
-  "slug": "walleye-capital",
-  "name": "Walleye Capital",
-  "logo": "https://swetierlist.com/logos/sm/walleye-capital-5d1d0b51.webp",
+  "slug": "g-research",
+  "name": "G-Research",
+  "logo": "https://swetierlist.com/logos/sm/g-research-16a3dbae.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "New York",
+  "based": "London",
   "valuation": "—"
  },
  {
@@ -827,16 +827,27 @@
  {
   "rank": 76,
   "tier": "A",
-  "slug": "the-voleon-group",
-  "name": "The Voleon Group",
-  "logo": "https://swetierlist.com/logos/sm/voleon-capital-management-d1e0535a.webp",
+  "slug": "walleye-capital",
+  "name": "Walleye Capital",
+  "logo": "https://swetierlist.com/logos/sm/walleye-capital-5d1d0b51.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "Berkeley",
+  "based": "New York",
   "valuation": "—"
  },
  {
   "rank": 77,
+  "tier": "A",
+  "slug": "millennium",
+  "name": "Millennium",
+  "logo": "https://swetierlist.com/logos/sm/millennium-partners-4633883b.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "New York",
+  "valuation": "$14B"
+ },
+ {
+  "rank": 78,
   "tier": "A",
   "slug": "balyasny",
   "name": "Balyasny",
@@ -847,18 +858,18 @@
   "valuation": "—"
  },
  {
-  "rank": 78,
+  "rank": 79,
   "tier": "A",
-  "slug": "prime-intellect",
-  "name": "Prime Intellect",
-  "logo": "https://swetierlist.com/logos/sm/primeintellect-ai-6faaeb75.webp",
-  "sector": "AI",
-  "stage": "Growth",
-  "based": "San Francisco",
-  "valuation": "$1B"
+  "slug": "the-voleon-group",
+  "name": "The Voleon Group",
+  "logo": "https://swetierlist.com/logos/sm/voleon-capital-management-d1e0535a.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Berkeley",
+  "valuation": "—"
  },
  {
-  "rank": 79,
+  "rank": 80,
   "tier": "A",
   "slug": "together-ai",
   "name": "Together AI",
@@ -869,29 +880,7 @@
   "valuation": "$8.3B"
  },
  {
-  "rank": 80,
-  "tier": "A",
-  "slug": "flow-traders",
-  "name": "Flow Traders",
-  "logo": "https://swetierlist.com/logos/sm/flow-traders-f2cfd7f7.webp",
-  "sector": "Trading",
-  "stage": "Public",
-  "based": "Amsterdam",
-  "valuation": "$1.1B"
- },
- {
   "rank": 81,
-  "tier": "A",
-  "slug": "humans-and",
-  "name": "humans&",
-  "logo": "https://swetierlist.com/logos/sm/humansand-6adfbdf1.webp",
-  "sector": "AI",
-  "stage": "Early",
-  "based": "San Francisco",
-  "valuation": "—"
- },
- {
-  "rank": 82,
   "tier": "A",
   "slug": "akuna-capital",
   "name": "Akuna Capital",
@@ -902,18 +891,18 @@
   "valuation": "—"
  },
  {
-  "rank": 83,
+  "rank": 82,
   "tier": "A",
-  "slug": "exa",
-  "name": "Exa",
-  "logo": "https://swetierlist.com/logos/sm/exa-ai-ff1d40d7.webp",
-  "sector": "Developer Tools",
-  "stage": "Growth",
+  "slug": "humans-and",
+  "name": "humans&",
+  "logo": "https://swetierlist.com/logos/sm/humansand-6adfbdf1.webp",
+  "sector": "AI",
+  "stage": "Early",
   "based": "San Francisco",
   "valuation": "—"
  },
  {
-  "rank": 84,
+  "rank": 83,
   "tier": "A",
   "slug": "browserbase",
   "name": "Browserbase",
@@ -924,40 +913,29 @@
   "valuation": "$300M"
  },
  {
+  "rank": 84,
+  "tier": "A",
+  "slug": "exa",
+  "name": "Exa",
+  "logo": "https://swetierlist.com/logos/sm/exa-ai-ff1d40d7.webp",
+  "sector": "Developer Tools",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "—"
+ },
+ {
   "rank": 85,
   "tier": "A",
-  "slug": "datadog",
-  "name": "Datadog",
-  "logo": "https://swetierlist.com/logos/sm/datadog-4b0314d6.webp",
-  "sector": "Data & Infra",
+  "slug": "flow-traders",
+  "name": "Flow Traders",
+  "logo": "https://swetierlist.com/logos/sm/flow-traders-f2cfd7f7.webp",
+  "sector": "Trading",
   "stage": "Public",
-  "based": "New York",
-  "valuation": "$67.3B"
+  "based": "Amsterdam",
+  "valuation": "$1.1B"
  },
  {
   "rank": 86,
-  "tier": "A",
-  "slug": "decagon",
-  "name": "Decagon",
-  "logo": "https://swetierlist.com/logos/sm/decagon-ai-7c20d48c.webp",
-  "sector": "AI",
-  "stage": "Growth",
-  "based": "San Francisco",
-  "valuation": "$4.5B"
- },
- {
-  "rank": 87,
-  "tier": "A",
-  "slug": "trajectory",
-  "name": "Trajectory",
-  "logo": "https://swetierlist.com/logos/sm/trajectory-ai-25754d73.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "San Francisco",
-  "valuation": "$300M"
- },
- {
-  "rank": 88,
   "tier": "A",
   "slug": "instinct",
   "name": "Instinct",
@@ -968,29 +946,7 @@
   "valuation": "$10B"
  },
  {
-  "rank": 89,
-  "tier": "A",
-  "slug": "harvey",
-  "name": "Harvey",
-  "logo": "https://swetierlist.com/logos/sm/harvey-ai-4b4a7a34.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "San Francisco",
-  "valuation": "$15.5B"
- },
- {
-  "rank": 90,
-  "tier": "A",
-  "slug": "elevenlabs",
-  "name": "ElevenLabs",
-  "logo": "https://swetierlist.com/logos/sm/elevenlabs-c7942e39.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "London",
-  "valuation": "$22B"
- },
- {
-  "rank": 91,
+  "rank": 87,
   "tier": "A",
   "slug": "roblox",
   "name": "Roblox",
@@ -1001,18 +957,40 @@
   "valuation": "$42.8B"
  },
  {
-  "rank": 92,
+  "rank": 88,
   "tier": "A",
-  "slug": "old-mission-capital",
-  "name": "Old Mission Capital",
-  "logo": "https://swetierlist.com/logos/sm/old-mission-eec1a2aa.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Chicago",
-  "valuation": "—"
+  "slug": "decagon",
+  "name": "Decagon",
+  "logo": "https://swetierlist.com/logos/sm/decagon-ai-7c20d48c.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$4.5B"
  },
  {
-  "rank": 93,
+  "rank": 89,
+  "tier": "A",
+  "slug": "trajectory",
+  "name": "Trajectory",
+  "logo": "https://swetierlist.com/logos/sm/trajectory-ai-25754d73.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "San Francisco",
+  "valuation": "$300M"
+ },
+ {
+  "rank": 90,
+  "tier": "A",
+  "slug": "harvey",
+  "name": "Harvey",
+  "logo": "https://swetierlist.com/logos/sm/harvey-ai-4b4a7a34.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "San Francisco",
+  "valuation": "$15.5B"
+ },
+ {
+  "rank": 91,
   "tier": "A",
   "slug": "andera",
   "name": "Andera",
@@ -1020,6 +998,28 @@
   "sector": "Enterprise",
   "stage": "Early",
   "based": "San Francisco",
+  "valuation": "—"
+ },
+ {
+  "rank": 92,
+  "tier": "A",
+  "slug": "elevenlabs",
+  "name": "ElevenLabs",
+  "logo": "https://swetierlist.com/logos/sm/elevenlabs-c7942e39.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "London",
+  "valuation": "$22B"
+ },
+ {
+  "rank": 93,
+  "tier": "A",
+  "slug": "old-mission-capital",
+  "name": "Old Mission Capital",
+  "logo": "https://swetierlist.com/logos/sm/old-mission-eec1a2aa.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Chicago",
   "valuation": "—"
  },
  {
@@ -1036,17 +1036,6 @@
  {
   "rank": 95,
   "tier": "A",
-  "slug": "shopify",
-  "name": "Shopify",
-  "logo": "https://swetierlist.com/logos/sm/shopify-8054c20f.webp",
-  "sector": "Consumer",
-  "stage": "Public",
-  "based": "Ottawa",
-  "valuation": "$182B"
- },
- {
-  "rank": 96,
-  "tier": "A",
   "slug": "sierra",
   "name": "Sierra",
   "logo": "https://swetierlist.com/logos/sm/sierra-87b00e73.webp",
@@ -1056,29 +1045,7 @@
   "valuation": "$30B"
  },
  {
-  "rank": 97,
-  "tier": "A",
-  "slug": "notion",
-  "name": "Notion",
-  "logo": "https://swetierlist.com/logos/sm/notionhq-408e8e1d.webp",
-  "sector": "Enterprise",
-  "stage": "Late stage",
-  "based": "San Francisco",
-  "valuation": "$11B"
- },
- {
-  "rank": 98,
-  "tier": "A",
-  "slug": "squarepoint-capital",
-  "name": "Squarepoint Capital",
-  "logo": "https://swetierlist.com/logos/sm/squarepoint-capital-6ab727ab.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "New York",
-  "valuation": "—"
- },
- {
-  "rank": 99,
+  "rank": 96,
   "tier": "A",
   "slug": "man-group",
   "name": "Man Group",
@@ -1089,7 +1056,18 @@
   "valuation": "$4.3B"
  },
  {
-  "rank": 100,
+  "rank": 97,
+  "tier": "A",
+  "slug": "shopify",
+  "name": "Shopify",
+  "logo": "https://swetierlist.com/logos/sm/shopify-8054c20f.webp",
+  "sector": "Consumer",
+  "stage": "Public",
+  "based": "Ottawa",
+  "valuation": "$182B"
+ },
+ {
+  "rank": 98,
   "tier": "A",
   "slug": "amazon",
   "name": "Amazon",
@@ -1100,41 +1078,19 @@
   "valuation": "$2.75T"
  },
  {
-  "rank": 101,
+  "rank": 99,
   "tier": "A",
-  "slug": "suno",
-  "name": "Suno",
-  "logo": "https://swetierlist.com/logos/sm/sunomusic-f00c6ea0.webp",
-  "sector": "AI",
-  "stage": "Growth",
-  "based": "Cambridge",
-  "valuation": "$5.4B"
- },
- {
-  "rank": 102,
-  "tier": "A",
-  "slug": "zoox",
-  "name": "Zoox",
-  "logo": "https://swetierlist.com/logos/sm/zoox-inc-1327b164.webp",
-  "sector": "Hardware",
-  "stage": "Subsidiary",
-  "based": "Foster City",
+  "slug": "squarepoint-capital",
+  "name": "Squarepoint Capital",
+  "logo": "https://swetierlist.com/logos/sm/squarepoint-capital-6ab727ab.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "New York",
   "valuation": "—"
  },
  {
-  "rank": 103,
+  "rank": 100,
   "tier": "A",
-  "slug": "linear",
-  "name": "Linear",
-  "logo": "https://swetierlist.com/logos/sm/linearapp-276e8574.webp",
-  "sector": "Developer Tools",
-  "stage": "Early",
-  "based": "San Francisco",
-  "valuation": "$2.5B"
- },
- {
-  "rank": 104,
-  "tier": "B",
   "slug": "figma",
   "name": "Figma",
   "logo": "https://swetierlist.com/logos/sm/figma-57ec27f2.webp",
@@ -1144,8 +1100,8 @@
   "valuation": "$9.5B"
  },
  {
-  "rank": 105,
-  "tier": "B",
+  "rank": 101,
+  "tier": "A",
   "slug": "uber",
   "name": "Uber",
   "logo": "https://swetierlist.com/logos/sm/uber-com-eb5a3e10.webp",
@@ -1155,29 +1111,29 @@
   "valuation": "$132B"
  },
  {
-  "rank": 106,
-  "tier": "B",
-  "slug": "anomaly",
-  "name": "Anomaly",
-  "logo": "https://swetierlist.com/logos/sm/anomaly-46ca25d9.webp",
-  "sector": "Developer Tools",
-  "stage": "Private",
-  "based": "Toronto",
-  "valuation": "—"
+  "rank": 102,
+  "tier": "A",
+  "slug": "notion",
+  "name": "Notion",
+  "logo": "https://swetierlist.com/logos/sm/notionhq-408e8e1d.webp",
+  "sector": "Enterprise",
+  "stage": "Late stage",
+  "based": "San Francisco",
+  "valuation": "$11B"
  },
  {
-  "rank": 107,
-  "tier": "B",
-  "slug": "coinbase",
-  "name": "Coinbase",
-  "logo": "https://swetierlist.com/logos/sm/coinbase-2a8ba641.webp",
-  "sector": "Fintech",
-  "stage": "Public",
-  "based": "Remote",
-  "valuation": "$24.2B"
+  "rank": 103,
+  "tier": "A",
+  "slug": "factory",
+  "name": "Factory",
+  "logo": "https://swetierlist.com/logos/sm/factory-hq-c04d0aef.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "San Francisco",
+  "valuation": "$5B"
  },
  {
-  "rank": 108,
+  "rank": 104,
   "tier": "B",
   "slug": "scale-ai",
   "name": "Scale AI",
@@ -1188,29 +1144,62 @@
   "valuation": "$29B"
  },
  {
+  "rank": 105,
+  "tier": "B",
+  "slug": "linear",
+  "name": "Linear",
+  "logo": "https://swetierlist.com/logos/sm/linearapp-276e8574.webp",
+  "sector": "Developer Tools",
+  "stage": "Early",
+  "based": "San Francisco",
+  "valuation": "$2.5B"
+ },
+ {
+  "rank": 106,
+  "tier": "B",
+  "slug": "zoox",
+  "name": "Zoox",
+  "logo": "https://swetierlist.com/logos/sm/zoox-inc-1327b164.webp",
+  "sector": "Hardware",
+  "stage": "Subsidiary",
+  "based": "Foster City",
+  "valuation": "—"
+ },
+ {
+  "rank": 107,
+  "tier": "B",
+  "slug": "coinbase",
+  "name": "Coinbase",
+  "logo": "https://swetierlist.com/logos/sm/coinbase-2a8ba641.webp",
+  "sector": "Fintech",
+  "stage": "Public",
+  "based": "San Francisco",
+  "valuation": "$24.2B"
+ },
+ {
+  "rank": 108,
+  "tier": "B",
+  "slug": "suno",
+  "name": "Suno",
+  "logo": "https://swetierlist.com/logos/sm/sunomusic-f00c6ea0.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "Cambridge",
+  "valuation": "$5.4B"
+ },
+ {
   "rank": 109,
   "tier": "B",
-  "slug": "factory",
-  "name": "Factory",
-  "logo": "https://swetierlist.com/logos/sm/factory-hq-c04d0aef.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "San Francisco",
-  "valuation": "$5B"
+  "slug": "anomaly",
+  "name": "Anomaly",
+  "logo": "https://swetierlist.com/logos/sm/anomaly-46ca25d9.webp",
+  "sector": "Developer Tools",
+  "stage": "Private",
+  "based": "Toronto",
+  "valuation": "—"
  },
  {
   "rank": 110,
-  "tier": "B",
-  "slug": "unconventional-ai",
-  "name": "Unconventional AI",
-  "logo": "https://swetierlist.com/logos/sm/unconvai-103fb97c.webp",
-  "sector": "Hardware",
-  "stage": "Early",
-  "based": "Mountain View",
-  "valuation": "$4.5B"
- },
- {
-  "rank": 111,
   "tier": "B",
   "slug": "robinhood",
   "name": "Robinhood",
@@ -1221,18 +1210,7 @@
   "valuation": "$62.2B"
  },
  {
-  "rank": 112,
-  "tier": "B",
-  "slug": "linkedin",
-  "name": "LinkedIn",
-  "logo": "https://swetierlist.com/logos/sm/linkedin-a987191e.webp",
-  "sector": "Big Tech",
-  "stage": "Subsidiary",
-  "based": "Sunnyvale",
-  "valuation": "—"
- },
- {
-  "rank": 113,
+  "rank": 111,
   "tier": "B",
   "slug": "nous-research",
   "name": "Nous Research",
@@ -1241,6 +1219,28 @@
   "stage": "Private",
   "based": "Austin",
   "valuation": "—"
+ },
+ {
+  "rank": 112,
+  "tier": "B",
+  "slug": "unconventional-ai",
+  "name": "Unconventional AI",
+  "logo": "https://swetierlist.com/logos/sm/unconvai-103fb97c.webp",
+  "sector": "Hardware",
+  "stage": "Early",
+  "based": "Mountain View",
+  "valuation": "$4.5B"
+ },
+ {
+  "rank": 113,
+  "tier": "B",
+  "slug": "snap",
+  "name": "Snap",
+  "logo": "https://swetierlist.com/logos/sm/snap-inc-co-2c9c2ce2.webp",
+  "sector": "Consumer",
+  "stage": "Public",
+  "based": "Santa Monica",
+  "valuation": "$9.3B"
  },
  {
   "rank": 114,
@@ -1256,27 +1256,16 @@
  {
   "rank": 115,
   "tier": "B",
-  "slug": "snap",
-  "name": "Snap",
-  "logo": "https://swetierlist.com/logos/sm/snap-inc-co-2c9c2ce2.webp",
-  "sector": "Consumer",
-  "stage": "Public",
-  "based": "Santa Monica",
-  "valuation": "$9.3B"
- },
- {
-  "rank": 116,
-  "tier": "B",
-  "slug": "conway-research",
-  "name": "Conway Research",
-  "logo": "https://swetierlist.com/logos/sm/conway-research-76b7c400.webp",
-  "sector": "AI",
-  "stage": "Early",
-  "based": "San Francisco",
+  "slug": "linkedin",
+  "name": "LinkedIn",
+  "logo": "https://swetierlist.com/logos/sm/linkedin-a987191e.webp",
+  "sector": "Big Tech",
+  "stage": "Subsidiary",
+  "based": "Sunnyvale",
   "valuation": "—"
  },
  {
-  "rank": 117,
+  "rank": 116,
   "tier": "B",
   "slug": "nuro",
   "name": "Nuro",
@@ -1285,6 +1274,17 @@
   "stage": "Growth",
   "based": "Mountain View",
   "valuation": "$6B"
+ },
+ {
+  "rank": 117,
+  "tier": "B",
+  "slug": "waabi",
+  "name": "Waabi",
+  "logo": "https://swetierlist.com/logos/sm/waabi-48dc7e68.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "Toronto",
+  "valuation": "—"
  },
  {
   "rank": 118,
@@ -1300,38 +1300,27 @@
  {
   "rank": 119,
   "tier": "B",
-  "slug": "waabi",
-  "name": "Waabi",
-  "logo": "https://swetierlist.com/logos/sm/waabi-48dc7e68.webp",
+  "slug": "midjourney",
+  "name": "Midjourney",
+  "logo": "https://swetierlist.com/logos/sm/midjourney-041d3c64.webp",
   "sector": "AI",
-  "stage": "Growth",
-  "based": "Toronto",
+  "stage": "Private",
+  "based": "San Francisco",
   "valuation": "—"
  },
  {
   "rank": 120,
   "tier": "B",
-  "slug": "abridge",
-  "name": "Abridge",
-  "logo": "https://swetierlist.com/logos/sm/abridgehq-08834d97.webp",
+  "slug": "conway-research",
+  "name": "Conway Research",
+  "logo": "https://swetierlist.com/logos/sm/conway-research-76b7c400.webp",
   "sector": "AI",
-  "stage": "Growth",
+  "stage": "Early",
   "based": "San Francisco",
-  "valuation": "$5.3B"
+  "valuation": "—"
  },
  {
   "rank": 121,
-  "tier": "B",
-  "slug": "replit",
-  "name": "Replit",
-  "logo": "https://swetierlist.com/logos/sm/repl-it-1718c298.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "Foster City",
-  "valuation": "$9B"
- },
- {
-  "rank": 122,
   "tier": "B",
   "slug": "doordash",
   "name": "DoorDash",
@@ -1342,40 +1331,29 @@
   "valuation": "$74.7B"
  },
  {
+  "rank": 122,
+  "tier": "B",
+  "slug": "replit",
+  "name": "Replit",
+  "logo": "https://swetierlist.com/logos/sm/repl-it-1718c298.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "Foster City",
+  "valuation": "$9B"
+ },
+ {
   "rank": 123,
   "tier": "B",
-  "slug": "midjourney",
-  "name": "Midjourney",
-  "logo": "https://swetierlist.com/logos/sm/midjourney-041d3c64.webp",
+  "slug": "abridge",
+  "name": "Abridge",
+  "logo": "https://swetierlist.com/logos/sm/abridgehq-08834d97.webp",
   "sector": "AI",
-  "stage": "Private",
+  "stage": "Growth",
   "based": "San Francisco",
-  "valuation": "—"
+  "valuation": "$5.3B"
  },
  {
   "rank": 124,
-  "tier": "B",
-  "slug": "plaid",
-  "name": "Plaid",
-  "logo": "https://swetierlist.com/logos/sm/plaid-c7cdbee5.webp",
-  "sector": "Fintech",
-  "stage": "Early",
-  "based": "San Francisco",
-  "valuation": "$8B"
- },
- {
-  "rank": 125,
-  "tier": "B",
-  "slug": "jain-global",
-  "name": "Jain Global",
-  "logo": "https://swetierlist.com/logos/sm/jain-global-f2c89497.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "New York",
-  "valuation": "—"
- },
- {
-  "rank": 126,
   "tier": "B",
   "slug": "openevidence",
   "name": "OpenEvidence",
@@ -1384,6 +1362,28 @@
   "stage": "Late stage",
   "based": "Miami",
   "valuation": "$15B"
+ },
+ {
+  "rank": 125,
+  "tier": "B",
+  "slug": "conduit",
+  "name": "Conduit",
+  "logo": "https://swetierlist.com/logos/sm/conduit-official-9069e15b.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "San Francisco",
+  "valuation": "—"
+ },
+ {
+  "rank": 126,
+  "tier": "B",
+  "slug": "plaid",
+  "name": "Plaid",
+  "logo": "https://swetierlist.com/logos/sm/plaid-c7cdbee5.webp",
+  "sector": "Fintech",
+  "stage": "Early",
+  "based": "San Francisco",
+  "valuation": "$8B"
  },
  {
   "rank": 127,
@@ -1399,27 +1399,16 @@
  {
   "rank": 128,
   "tier": "B",
-  "slug": "belvedere-trading",
-  "name": "Belvedere Trading",
-  "logo": "https://swetierlist.com/logos/sm/teambelvedere-1a02b205.webp",
+  "slug": "jain-global",
+  "name": "Jain Global",
+  "logo": "https://swetierlist.com/logos/sm/jain-global-f2c89497.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "Chicago",
+  "based": "New York",
   "valuation": "—"
  },
  {
   "rank": 129,
-  "tier": "B",
-  "slug": "conduit",
-  "name": "Conduit",
-  "logo": "https://swetierlist.com/logos/sm/conduit-official-9069e15b.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "San Francisco",
-  "valuation": "—"
- },
- {
-  "rank": 130,
   "tier": "B",
   "slug": "tencent",
   "name": "Tencent",
@@ -1430,7 +1419,29 @@
   "valuation": "$386B"
  },
  {
+  "rank": 130,
+  "tier": "B",
+  "slug": "belvedere-trading",
+  "name": "Belvedere Trading",
+  "logo": "https://swetierlist.com/logos/sm/teambelvedere-1a02b205.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Chicago",
+  "valuation": "—"
+ },
+ {
   "rank": 131,
+  "tier": "B",
+  "slug": "afterquery",
+  "name": "AfterQuery",
+  "logo": "https://swetierlist.com/logos/sm/afterquery-e193bcfa.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$3.2B"
+ },
+ {
+  "rank": 132,
   "tier": "B",
   "slug": "wolverine-trading",
   "name": "Wolverine Trading",
@@ -1439,17 +1450,6 @@
   "stage": "Private",
   "based": "Chicago",
   "valuation": "—"
- },
- {
-  "rank": 132,
-  "tier": "B",
-  "slug": "fal",
-  "name": "fal",
-  "logo": "https://swetierlist.com/logos/sm/features-and-labels-552aaf40.webp",
-  "sector": "Data & Infra",
-  "stage": "Late stage",
-  "based": "San Francisco",
-  "valuation": "$16B"
  },
  {
   "rank": 133,
@@ -1476,13 +1476,13 @@
  {
   "rank": 135,
   "tier": "B",
-  "slug": "rox",
-  "name": "Rox",
-  "logo": "https://swetierlist.com/logos/sm/rox-data-corp-6f5ea7f5.webp",
-  "sector": "AI",
-  "stage": "Early",
-  "based": "San Francisco",
-  "valuation": "$1.3B"
+  "slug": "cerebras-systems",
+  "name": "Cerebras Systems",
+  "logo": "https://swetierlist.com/logos/sm/cerebras-systems-8ac42cfe.webp",
+  "sector": "Hardware",
+  "stage": "Public",
+  "based": "Sunnyvale",
+  "valuation": "$25.6B"
  },
  {
   "rank": 136,
@@ -1498,27 +1498,16 @@
  {
   "rank": 137,
   "tier": "B",
-  "slug": "afterquery",
-  "name": "AfterQuery",
-  "logo": "https://swetierlist.com/logos/sm/afterquery-e193bcfa.webp",
-  "sector": "AI",
-  "stage": "Growth",
+  "slug": "fal",
+  "name": "fal",
+  "logo": "https://swetierlist.com/logos/sm/features-and-labels-552aaf40.webp",
+  "sector": "Data & Infra",
+  "stage": "Late stage",
   "based": "San Francisco",
-  "valuation": "$3.2B"
+  "valuation": "$16B"
  },
  {
   "rank": 138,
-  "tier": "B",
-  "slug": "cerebras-systems",
-  "name": "Cerebras Systems",
-  "logo": "https://swetierlist.com/logos/sm/cerebras-systems-8ac42cfe.webp",
-  "sector": "Hardware",
-  "stage": "Public",
-  "based": "Sunnyvale",
-  "valuation": "$25.6B"
- },
- {
-  "rank": 139,
   "tier": "B",
   "slug": "mintlify",
   "name": "Mintlify",
@@ -1529,15 +1518,26 @@
   "valuation": "$500M"
  },
  {
+  "rank": 139,
+  "tier": "B",
+  "slug": "sesame",
+  "name": "Sesame",
+  "logo": "https://swetierlist.com/logos/sm/sesameai-1009ef10.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "San Francisco",
+  "valuation": "—"
+ },
+ {
   "rank": 140,
   "tier": "B",
-  "slug": "clay",
-  "name": "Clay",
-  "logo": "https://swetierlist.com/logos/sm/grow-with-clay-36267a51.webp",
-  "sector": "Enterprise",
+  "slug": "zipline",
+  "name": "Zipline",
+  "logo": "https://swetierlist.com/logos/sm/zipline-0f5efdd0.webp",
+  "sector": "Hardware",
   "stage": "Growth",
-  "based": "New York",
-  "valuation": "$7.1B"
+  "based": "South San Francisco",
+  "valuation": "$21.5B"
  },
  {
   "rank": 141,
@@ -1553,35 +1553,35 @@
  {
   "rank": 142,
   "tier": "B",
-  "slug": "inception",
-  "name": "Inception",
-  "logo": "https://swetierlist.com/logos/sm/inception-labs-ai-9a43532f.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "Redwood City",
-  "valuation": "—"
+  "slug": "clay",
+  "name": "Clay",
+  "logo": "https://swetierlist.com/logos/sm/grow-with-clay-36267a51.webp",
+  "sector": "Enterprise",
+  "stage": "Growth",
+  "based": "New York",
+  "valuation": "$7.1B"
  },
  {
   "rank": 143,
   "tier": "B",
-  "slug": "sesame",
-  "name": "Sesame",
-  "logo": "https://swetierlist.com/logos/sm/sesameai-1009ef10.webp",
-  "sector": "AI",
+  "slug": "quantlab",
+  "name": "Quantlab",
+  "logo": "https://swetierlist.com/logos/sm/quantlab-financial-74811a8b.webp",
+  "sector": "Trading",
   "stage": "Private",
-  "based": "San Francisco",
+  "based": "Houston",
   "valuation": "—"
  },
  {
   "rank": 144,
   "tier": "B",
-  "slug": "zipline",
-  "name": "Zipline",
-  "logo": "https://swetierlist.com/logos/sm/zipline-0f5efdd0.webp",
-  "sector": "Hardware",
-  "stage": "Growth",
-  "based": "South San Francisco",
-  "valuation": "$21.5B"
+  "slug": "rox",
+  "name": "Rox",
+  "logo": "https://swetierlist.com/logos/sm/rox-data-corp-6f5ea7f5.webp",
+  "sector": "AI",
+  "stage": "Early",
+  "based": "San Francisco",
+  "valuation": "$1.3B"
  },
  {
   "rank": 145,
@@ -1597,71 +1597,16 @@
  {
   "rank": 146,
   "tier": "B",
-  "slug": "runway",
-  "name": "Runway",
-  "logo": "https://swetierlist.com/logos/sm/runwayml-29558b09.webp",
+  "slug": "inception",
+  "name": "Inception",
+  "logo": "https://swetierlist.com/logos/sm/inception-labs-ai-9a43532f.webp",
   "sector": "AI",
-  "stage": "Late stage",
-  "based": "New York",
-  "valuation": "$5.3B"
+  "stage": "Private",
+  "based": "Redwood City",
+  "valuation": "—"
  },
  {
   "rank": 147,
-  "tier": "B",
-  "slug": "black-forest-labs",
-  "name": "Black Forest Labs",
-  "logo": "https://swetierlist.com/logos/sm/bflai-98e59eff.webp",
-  "sector": "AI",
-  "stage": "Growth",
-  "based": "Freiburg",
-  "valuation": "$3.3B"
- },
- {
-  "rank": 148,
-  "tier": "B",
-  "slug": "minimax",
-  "name": "MiniMax",
-  "logo": "https://swetierlist.com/logos/sm/minimax-ai-fe36ac47.webp",
-  "sector": "AI",
-  "stage": "Public",
-  "based": "Shanghai",
-  "valuation": "—"
- },
- {
-  "rank": 149,
-  "tier": "B",
-  "slug": "valve",
-  "name": "Valve",
-  "logo": "https://swetierlist.com/logos/sm/valve-corporation-b76202f1.webp",
-  "sector": "Gaming",
-  "stage": "Private",
-  "based": "Bellevue",
-  "valuation": "—"
- },
- {
-  "rank": 150,
-  "tier": "B",
-  "slug": "quantlab",
-  "name": "Quantlab",
-  "logo": "https://swetierlist.com/logos/sm/quantlab-financial-74811a8b.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Houston",
-  "valuation": "—"
- },
- {
-  "rank": 151,
-  "tier": "B",
-  "slug": "tigerbeetle",
-  "name": "TigerBeetle",
-  "logo": "https://swetierlist.com/logos/sm/tigerbeetle-aed49cfa.webp",
-  "sector": "Data & Infra",
-  "stage": "Private",
-  "based": "—",
-  "valuation": "—"
- },
- {
-  "rank": 152,
   "tier": "B",
   "slug": "microsoft",
   "name": "Microsoft",
@@ -1672,40 +1617,62 @@
   "valuation": "$3.34T"
  },
  {
-  "rank": 153,
+  "rank": 148,
   "tier": "B",
-  "slug": "wafer",
-  "name": "Wafer",
-  "logo": "https://swetierlist.com/logos/sm/wafer-ai-e7111f48.webp",
-  "sector": "AI",
-  "stage": "Early",
-  "based": "San Francisco",
-  "valuation": "—"
- },
- {
-  "rank": 154,
-  "tier": "B",
-  "slug": "rubrik",
-  "name": "Rubrik",
-  "logo": "https://swetierlist.com/logos/sm/rubrik-34622d56.webp",
-  "sector": "Security",
-  "stage": "Public",
-  "based": "Palo Alto",
-  "valuation": "$25.7B"
- },
- {
-  "rank": 155,
-  "tier": "B",
-  "slug": "reflection-ai",
-  "name": "Reflection AI",
-  "logo": "https://swetierlist.com/logos/sm/reflectionai-a851ee99.webp",
+  "slug": "runway",
+  "name": "Runway",
+  "logo": "https://swetierlist.com/logos/sm/runwayml-29558b09.webp",
   "sector": "AI",
   "stage": "Late stage",
   "based": "New York",
-  "valuation": "$25B"
+  "valuation": "$5.3B"
  },
  {
-  "rank": 156,
+  "rank": 149,
+  "tier": "B",
+  "slug": "minimax",
+  "name": "MiniMax",
+  "logo": "https://swetierlist.com/logos/sm/minimax-ai-fe36ac47.webp",
+  "sector": "AI",
+  "stage": "Public",
+  "based": "Shanghai",
+  "valuation": "—"
+ },
+ {
+  "rank": 150,
+  "tier": "B",
+  "slug": "black-forest-labs",
+  "name": "Black Forest Labs",
+  "logo": "https://swetierlist.com/logos/sm/bflai-98e59eff.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "Freiburg",
+  "valuation": "$3.3B"
+ },
+ {
+  "rank": 151,
+  "tier": "B",
+  "slug": "valve",
+  "name": "Valve",
+  "logo": "https://swetierlist.com/logos/sm/valve-corporation-b76202f1.webp",
+  "sector": "Gaming",
+  "stage": "Private",
+  "based": "Bellevue",
+  "valuation": "—"
+ },
+ {
+  "rank": 152,
+  "tier": "B",
+  "slug": "tigerbeetle",
+  "name": "TigerBeetle",
+  "logo": "https://swetierlist.com/logos/sm/tigerbeetle-aed49cfa.webp",
+  "sector": "Data & Infra",
+  "stage": "Private",
+  "based": "—",
+  "valuation": "—"
+ },
+ {
+  "rank": 153,
   "tier": "B",
   "slug": "goodfire",
   "name": "Goodfire",
@@ -1716,18 +1683,18 @@
   "valuation": "$1.3B"
  },
  {
-  "rank": 157,
+  "rank": 154,
   "tier": "B",
-  "slug": "hap-capital",
-  "name": "HAP Capital",
-  "logo": "https://swetierlist.com/logos/sm/hap-capital-adafd07d.webp",
-  "sector": "Trading",
-  "stage": "Private",
+  "slug": "reflection-ai",
+  "name": "Reflection AI",
+  "logo": "https://swetierlist.com/logos/sm/reflectionai-a851ee99.webp",
+  "sector": "AI",
+  "stage": "Late stage",
   "based": "New York",
-  "valuation": "—"
+  "valuation": "$25B"
  },
  {
-  "rank": 158,
+  "rank": 155,
   "tier": "B",
   "slug": "essential-ai",
   "name": "Essential AI",
@@ -1738,29 +1705,29 @@
   "valuation": "—"
  },
  {
-  "rank": 159,
+  "rank": 156,
   "tier": "B",
-  "slug": "z-ai",
-  "name": "Z.ai",
-  "logo": "https://swetierlist.com/logos/sm/zdotai-fbbdfd75.webp",
-  "sector": "AI",
-  "stage": "Public",
-  "based": "Beijing",
+  "slug": "hap-capital",
+  "name": "HAP Capital",
+  "logo": "https://swetierlist.com/logos/sm/hap-capital-adafd07d.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "New York",
   "valuation": "—"
  },
  {
-  "rank": 160,
+  "rank": 157,
   "tier": "B",
-  "slug": "mistral-ai",
-  "name": "Mistral AI",
-  "logo": "https://swetierlist.com/logos/sm/mistralai-cec6b4e0.webp",
+  "slug": "wafer",
+  "name": "Wafer",
+  "logo": "https://swetierlist.com/logos/sm/wafer-ai-e7111f48.webp",
   "sector": "AI",
-  "stage": "Late stage",
-  "based": "Paris",
-  "valuation": "$24B"
+  "stage": "Early",
+  "based": "San Francisco",
+  "valuation": "—"
  },
  {
-  "rank": 161,
+  "rank": 158,
   "tier": "B",
   "slug": "turbopuffer",
   "name": "Turbopuffer",
@@ -1769,6 +1736,39 @@
   "stage": "Private",
   "based": "Ottawa",
   "valuation": "—"
+ },
+ {
+  "rank": 159,
+  "tier": "B",
+  "slug": "antithesis",
+  "name": "Antithesis",
+  "logo": "https://swetierlist.com/logos/sm/antithesis-operations-11448425.webp",
+  "sector": "Developer Tools",
+  "stage": "Private",
+  "based": "Vienna",
+  "valuation": "—"
+ },
+ {
+  "rank": 160,
+  "tier": "B",
+  "slug": "rubrik",
+  "name": "Rubrik",
+  "logo": "https://swetierlist.com/logos/sm/rubrik-34622d56.webp",
+  "sector": "Security",
+  "stage": "Public",
+  "based": "Palo Alto",
+  "valuation": "$25.7B"
+ },
+ {
+  "rank": 161,
+  "tier": "B",
+  "slug": "mistral-ai",
+  "name": "Mistral AI",
+  "logo": "https://swetierlist.com/logos/sm/mistralai-cec6b4e0.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "Paris",
+  "valuation": "$24B"
  },
  {
   "rank": 162,
@@ -1784,23 +1784,23 @@
  {
   "rank": 163,
   "tier": "B",
-  "slug": "antithesis",
-  "name": "Antithesis",
-  "logo": "https://swetierlist.com/logos/sm/antithesis-operations-11448425.webp",
-  "sector": "Developer Tools",
-  "stage": "Private",
-  "based": "Vienna",
+  "slug": "z-ai",
+  "name": "Z.ai",
+  "logo": "https://swetierlist.com/logos/sm/zdotai-fbbdfd75.webp",
+  "sector": "AI",
+  "stage": "Public",
+  "based": "Beijing",
   "valuation": "—"
  },
  {
   "rank": 164,
   "tier": "B",
-  "slug": "worldquant",
-  "name": "WorldQuant",
-  "logo": "https://swetierlist.com/logos/sm/worldquant-83867b77.webp",
+  "slug": "gsa-capital",
+  "name": "GSA Capital",
+  "logo": "https://swetierlist.com/logos/sm/gsacapital-bd6bc072.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "Old Greenwich",
+  "based": "London",
   "valuation": "—"
  },
  {
@@ -1817,38 +1817,16 @@
  {
   "rank": 166,
   "tier": "B",
-  "slug": "metr",
-  "name": "METR",
-  "logo": "https://swetierlist.com/logos/sm/metr-evals-1c245512.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "Berkeley",
-  "valuation": "—"
+  "slug": "hex",
+  "name": "Hex",
+  "logo": "https://swetierlist.com/logos/sm/hex-technologies-a6ff7594.webp",
+  "sector": "Data & Infra",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$1.2B"
  },
  {
   "rank": 167,
-  "tier": "B",
-  "slug": "gsa-capital",
-  "name": "GSA Capital",
-  "logo": "https://swetierlist.com/logos/sm/gsacapital-bd6bc072.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
- },
- {
-  "rank": 168,
-  "tier": "B",
-  "slug": "cloudflare",
-  "name": "Cloudflare",
-  "logo": "https://swetierlist.com/logos/sm/cloudflare-a136fd4c.webp",
-  "sector": "Data & Infra",
-  "stage": "Public",
-  "based": "San Francisco",
-  "valuation": "$138B"
- },
- {
-  "rank": 169,
   "tier": "B",
   "slug": "genesis-ai",
   "name": "Genesis AI",
@@ -1859,18 +1837,29 @@
   "valuation": "—"
  },
  {
-  "rank": 170,
+  "rank": 168,
   "tier": "B",
-  "slug": "hex",
-  "name": "Hex",
-  "logo": "https://swetierlist.com/logos/sm/hex-technologies-a6ff7594.webp",
-  "sector": "Data & Infra",
-  "stage": "Growth",
-  "based": "San Francisco",
-  "valuation": "$1.2B"
+  "slug": "worldquant",
+  "name": "WorldQuant",
+  "logo": "https://swetierlist.com/logos/sm/worldquant-83867b77.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Old Greenwich",
+  "valuation": "—"
  },
  {
-  "rank": 171,
+  "rank": 169,
+  "tier": "B",
+  "slug": "metr",
+  "name": "METR",
+  "logo": "https://swetierlist.com/logos/sm/metr-evals-1c245512.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "Berkeley",
+  "valuation": "—"
+ },
+ {
+  "rank": 170,
   "tier": "B",
   "slug": "figure-ai",
   "name": "Figure AI",
@@ -1881,40 +1870,7 @@
   "valuation": "$39B"
  },
  {
-  "rank": 172,
-  "tier": "B",
-  "slug": "graphite",
-  "name": "Graphite",
-  "logo": "https://swetierlist.com/logos/sm/withgraphite-2d3714d4.webp",
-  "sector": "Developer Tools",
-  "stage": "Private",
-  "based": "New York",
-  "valuation": "—"
- },
- {
-  "rank": 173,
-  "tier": "B",
-  "slug": "chai-discovery",
-  "name": "Chai Discovery",
-  "logo": "https://swetierlist.com/logos/sm/chaidiscovery-7bceeb71.webp",
-  "sector": "Health & Bio",
-  "stage": "Growth",
-  "based": "San Francisco",
-  "valuation": "$3.8B"
- },
- {
-  "rank": 174,
-  "tier": "B",
-  "slug": "resend",
-  "name": "Resend",
-  "logo": "https://swetierlist.com/logos/sm/resend-a27f8d23.webp",
-  "sector": "Developer Tools",
-  "stage": "Private",
-  "based": "San Francisco",
-  "valuation": "—"
- },
- {
-  "rank": 175,
+  "rank": 171,
   "tier": "B",
   "slug": "greptile",
   "name": "Greptile",
@@ -1925,29 +1881,40 @@
   "valuation": "$750M"
  },
  {
-  "rank": 176,
+  "rank": 172,
   "tier": "B",
-  "slug": "genspark",
-  "name": "Genspark",
-  "logo": "https://swetierlist.com/logos/sm/gensparkai-06b297f6.webp",
-  "sector": "AI",
-  "stage": "Growth",
-  "based": "Palo Alto",
-  "valuation": "$2.6B"
- },
- {
-  "rank": 177,
-  "tier": "B",
-  "slug": "coderabbit",
-  "name": "CodeRabbit",
-  "logo": "https://swetierlist.com/logos/sm/coderabbitai-947b3149.webp",
-  "sector": "Developer Tools",
+  "slug": "chai-discovery",
+  "name": "Chai Discovery",
+  "logo": "https://swetierlist.com/logos/sm/chaidiscovery-7bceeb71.webp",
+  "sector": "Health & Bio",
   "stage": "Growth",
   "based": "San Francisco",
-  "valuation": "$1.5B"
+  "valuation": "$3.8B"
  },
  {
-  "rank": 178,
+  "rank": 173,
+  "tier": "B",
+  "slug": "cloudflare",
+  "name": "Cloudflare",
+  "logo": "https://swetierlist.com/logos/sm/cloudflare-a136fd4c.webp",
+  "sector": "Data & Infra",
+  "stage": "Public",
+  "based": "San Francisco",
+  "valuation": "$138B"
+ },
+ {
+  "rank": 174,
+  "tier": "B",
+  "slug": "graphite",
+  "name": "Graphite",
+  "logo": "https://swetierlist.com/logos/sm/withgraphite-2d3714d4.webp",
+  "sector": "Developer Tools",
+  "stage": "Private",
+  "based": "New York",
+  "valuation": "—"
+ },
+ {
+  "rank": 175,
   "tier": "B",
   "slug": "attio",
   "name": "Attio",
@@ -1958,18 +1925,29 @@
   "valuation": "—"
  },
  {
-  "rank": 179,
+  "rank": 176,
   "tier": "B",
-  "slug": "block",
-  "name": "Block",
-  "logo": "https://swetierlist.com/logos/sm/joinblock-2c42866e.webp",
-  "sector": "Fintech",
-  "stage": "Public",
-  "based": "Oakland",
-  "valuation": "$46.5B"
+  "slug": "coderabbit",
+  "name": "CodeRabbit",
+  "logo": "https://swetierlist.com/logos/sm/coderabbitai-947b3149.webp",
+  "sector": "Developer Tools",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$1.5B"
  },
  {
-  "rank": 180,
+  "rank": 177,
+  "tier": "B",
+  "slug": "cockroach-labs",
+  "name": "Cockroach Labs",
+  "logo": "https://swetierlist.com/logos/sm/cockroach-labs-19c9e9e7.webp",
+  "sector": "Data & Infra",
+  "stage": "Growth",
+  "based": "New York",
+  "valuation": "$5B"
+ },
+ {
+  "rank": 178,
   "tier": "B",
   "slug": "redwood-research",
   "name": "Redwood Research",
@@ -1980,15 +1958,37 @@
   "valuation": "—"
  },
  {
+  "rank": 179,
+  "tier": "B",
+  "slug": "resend",
+  "name": "Resend",
+  "logo": "https://swetierlist.com/logos/sm/resend-a27f8d23.webp",
+  "sector": "Developer Tools",
+  "stage": "Private",
+  "based": "San Francisco",
+  "valuation": "—"
+ },
+ {
+  "rank": 180,
+  "tier": "B",
+  "slug": "genspark",
+  "name": "Genspark",
+  "logo": "https://swetierlist.com/logos/sm/gensparkai-06b297f6.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "Palo Alto",
+  "valuation": "$2.6B"
+ },
+ {
   "rank": 181,
   "tier": "B",
-  "slug": "cockroach-labs",
-  "name": "Cockroach Labs",
-  "logo": "https://swetierlist.com/logos/sm/cockroach-labs-19c9e9e7.webp",
-  "sector": "Data & Infra",
-  "stage": "Growth",
-  "based": "New York",
-  "valuation": "$5B"
+  "slug": "block",
+  "name": "Block",
+  "logo": "https://swetierlist.com/logos/sm/joinblock-2c42866e.webp",
+  "sector": "Fintech",
+  "stage": "Public",
+  "based": "Oakland",
+  "valuation": "$46.5B"
  },
  {
   "rank": 182,
@@ -2004,6 +2004,28 @@
  {
   "rank": 183,
   "tier": "B",
+  "slug": "engineers-gate",
+  "name": "Engineers Gate",
+  "logo": "https://swetierlist.com/logos/sm/engineers-gate-b599e0da.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "New York",
+  "valuation": "—"
+ },
+ {
+  "rank": 184,
+  "tier": "B",
+  "slug": "wintermute",
+  "name": "Wintermute",
+  "logo": "https://swetierlist.com/logos/sm/wintermute-trading-d858604b.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "London",
+  "valuation": "—"
+ },
+ {
+  "rank": 185,
+  "tier": "B",
   "slug": "convex",
   "name": "Convex",
   "logo": "https://swetierlist.com/logos/sm/convex-dev-0633ef81.webp",
@@ -2011,28 +2033,6 @@
   "stage": "Private",
   "based": "San Francisco",
   "valuation": "—"
- },
- {
-  "rank": 184,
-  "tier": "B",
-  "slug": "reka-ai",
-  "name": "Reka AI",
-  "logo": "https://swetierlist.com/logos/sm/reka-ai-2d63172f.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "Sunnyvale",
-  "valuation": "—"
- },
- {
-  "rank": 185,
-  "tier": "B",
-  "slug": "heygen",
-  "name": "HeyGen",
-  "logo": "https://swetierlist.com/logos/sm/heygen-c1e2d605.webp",
-  "sector": "AI",
-  "stage": "Early",
-  "based": "Los Angeles",
-  "valuation": "$500M"
  },
  {
   "rank": 186,
@@ -2048,17 +2048,6 @@
  {
   "rank": 187,
   "tier": "B",
-  "slug": "grafana",
-  "name": "Grafana",
-  "logo": "https://swetierlist.com/logos/sm/grafana-labs-34c765d6.webp",
-  "sector": "Data & Infra",
-  "stage": "Growth",
-  "based": "New York",
-  "valuation": "$6B"
- },
- {
-  "rank": 188,
-  "tier": "B",
   "slug": "warp",
   "name": "Warp",
   "logo": "https://swetierlist.com/logos/sm/warpdotdev-6be4b63d.webp",
@@ -2068,40 +2057,29 @@
   "valuation": "—"
  },
  {
+  "rank": 188,
+  "tier": "B",
+  "slug": "heygen",
+  "name": "HeyGen",
+  "logo": "https://swetierlist.com/logos/sm/heygen-c1e2d605.webp",
+  "sector": "AI",
+  "stage": "Early",
+  "based": "Los Angeles",
+  "valuation": "$500M"
+ },
+ {
   "rank": 189,
   "tier": "B",
-  "slug": "engineers-gate",
-  "name": "Engineers Gate",
-  "logo": "https://swetierlist.com/logos/sm/engineers-gate-b599e0da.webp",
-  "sector": "Trading",
-  "stage": "Private",
+  "slug": "grafana",
+  "name": "Grafana",
+  "logo": "https://swetierlist.com/logos/sm/grafana-labs-34c765d6.webp",
+  "sector": "Data & Infra",
+  "stage": "Growth",
   "based": "New York",
-  "valuation": "—"
+  "valuation": "$6B"
  },
  {
   "rank": 190,
-  "tier": "B",
-  "slug": "wintermute",
-  "name": "Wintermute",
-  "logo": "https://swetierlist.com/logos/sm/wintermute-trading-d858604b.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
- },
- {
-  "rank": 191,
-  "tier": "B",
-  "slug": "rokos-capital-management",
-  "name": "Rokos Capital Management",
-  "logo": "https://swetierlist.com/logos/sm/rokoscapitalmanagement-d00c4526.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
- },
- {
-  "rank": 192,
   "tier": "B",
   "slug": "bloomberg",
   "name": "Bloomberg",
@@ -2112,14 +2090,36 @@
   "valuation": "—"
  },
  {
+  "rank": 191,
+  "tier": "B",
+  "slug": "reka-ai",
+  "name": "Reka AI",
+  "logo": "https://swetierlist.com/logos/sm/reka-ai-2d63172f.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "Sunnyvale",
+  "valuation": "—"
+ },
+ {
+  "rank": 192,
+  "tier": "B",
+  "slug": "thirdlayer",
+  "name": "ThirdLayer",
+  "logo": "https://swetierlist.com/logos/sm/thirdlayerai-f12c7e91.webp",
+  "sector": "AI",
+  "stage": "Early",
+  "based": "San Francisco",
+  "valuation": "—"
+ },
+ {
   "rank": 193,
   "tier": "B",
-  "slug": "transluce",
-  "name": "Transluce",
-  "logo": "https://swetierlist.com/logos/sm/transluce-b9296f94.webp",
-  "sector": "AI",
+  "slug": "rokos-capital-management",
+  "name": "Rokos Capital Management",
+  "logo": "https://swetierlist.com/logos/sm/rokoscapitalmanagement-d00c4526.webp",
+  "sector": "Trading",
   "stage": "Private",
-  "based": "San Francisco",
+  "based": "London",
   "valuation": "—"
  },
  {
@@ -2136,11 +2136,11 @@
  {
   "rank": 195,
   "tier": "B",
-  "slug": "thirdlayer",
-  "name": "ThirdLayer",
-  "logo": "https://swetierlist.com/logos/sm/thirdlayerai-f12c7e91.webp",
+  "slug": "transluce",
+  "name": "Transluce",
+  "logo": "https://swetierlist.com/logos/sm/transluce-b9296f94.webp",
   "sector": "AI",
-  "stage": "Early",
+  "stage": "Private",
   "based": "San Francisco",
   "valuation": "—"
  },
@@ -2158,13 +2158,13 @@
  {
   "rank": 197,
   "tier": "B",
-  "slug": "3red-partners",
-  "name": "3Red Partners",
-  "logo": "https://swetierlist.com/logos/sm/3red-partners-1811799c.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Chicago",
-  "valuation": "—"
+  "slug": "adobe",
+  "name": "Adobe",
+  "logo": "https://swetierlist.com/logos/sm/adobe-778cd38f.webp",
+  "sector": "Enterprise",
+  "stage": "Public",
+  "based": "San Jose",
+  "valuation": "$85.1B"
  },
  {
   "rank": 198,
@@ -2180,49 +2180,16 @@
  {
   "rank": 199,
   "tier": "B",
-  "slug": "adobe",
-  "name": "Adobe",
-  "logo": "https://swetierlist.com/logos/sm/adobe-778cd38f.webp",
-  "sector": "Enterprise",
-  "stage": "Public",
-  "based": "San Jose",
-  "valuation": "$85.1B"
- },
- {
-  "rank": 200,
-  "tier": "B",
-  "slug": "mercury",
-  "name": "Mercury",
-  "logo": "https://swetierlist.com/logos/sm/mercuryhq-dc2939ad.webp",
-  "sector": "Fintech",
-  "stage": "Growth",
-  "based": "San Francisco",
-  "valuation": "$5.2B"
- },
- {
-  "rank": 201,
-  "tier": "B",
-  "slug": "lila-sciences",
-  "name": "Lila Sciences",
-  "logo": "https://swetierlist.com/logos/sm/lila-sciences-e11ff552.webp",
-  "sector": "Health & Bio",
-  "stage": "Early",
-  "based": "Cambridge",
-  "valuation": "$1.3B"
- },
- {
-  "rank": 202,
-  "tier": "B",
-  "slug": "element-capital",
-  "name": "Element Capital",
-  "logo": "https://swetierlist.com/logos/sm/element-capital-management-12e68928.webp",
+  "slug": "3red-partners",
+  "name": "3Red Partners",
+  "logo": "https://swetierlist.com/logos/sm/3red-partners-1811799c.webp",
   "sector": "Trading",
   "stage": "Private",
-  "based": "New York",
+  "based": "Chicago",
   "valuation": "—"
  },
  {
-  "rank": 203,
+  "rank": 200,
   "tier": "B",
   "slug": "instacart",
   "name": "Instacart",
@@ -2233,29 +2200,7 @@
   "valuation": "$13.3B"
  },
  {
-  "rank": 204,
-  "tier": "B",
-  "slug": "vannevar-labs",
-  "name": "Vannevar Labs",
-  "logo": "https://swetierlist.com/logos/sm/vannevar-labs-34150cf4.webp",
-  "sector": "Defense & Space",
-  "stage": "Private",
-  "based": "Palo Alto",
-  "valuation": "—"
- },
- {
-  "rank": 205,
-  "tier": "B",
-  "slug": "brevan-howard",
-  "name": "Brevan Howard",
-  "logo": "https://swetierlist.com/logos/sm/brevan-howard-3a18faab.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
- },
- {
-  "rank": 206,
+  "rank": 201,
   "tier": "B",
   "slug": "paradigm",
   "name": "Paradigm",
@@ -2266,18 +2211,29 @@
   "valuation": "—"
  },
  {
-  "rank": 207,
+  "rank": 202,
   "tier": "B",
-  "slug": "salesforce",
-  "name": "Salesforce",
-  "logo": "https://swetierlist.com/logos/sm/salesforce-02ac18d5.webp",
-  "sector": "Enterprise",
-  "stage": "Public",
-  "based": "San Francisco",
-  "valuation": "$143B"
+  "slug": "vannevar-labs",
+  "name": "Vannevar Labs",
+  "logo": "https://swetierlist.com/logos/sm/vannevar-labs-34150cf4.webp",
+  "sector": "Defense & Space",
+  "stage": "Private",
+  "based": "Palo Alto",
+  "valuation": "—"
  },
  {
-  "rank": 208,
+  "rank": 203,
+  "tier": "B",
+  "slug": "lila-sciences",
+  "name": "Lila Sciences",
+  "logo": "https://swetierlist.com/logos/sm/lila-sciences-e11ff552.webp",
+  "sector": "Health & Bio",
+  "stage": "Early",
+  "based": "Cambridge",
+  "valuation": "$1.3B"
+ },
+ {
+  "rank": 204,
   "tier": "B",
   "slug": "temporal",
   "name": "Temporal",
@@ -2288,7 +2244,29 @@
   "valuation": "$12.6B"
  },
  {
-  "rank": 209,
+  "rank": 205,
+  "tier": "B",
+  "slug": "salesforce",
+  "name": "Salesforce",
+  "logo": "https://swetierlist.com/logos/sm/salesforce-02ac18d5.webp",
+  "sector": "Enterprise",
+  "stage": "Public",
+  "based": "San Francisco",
+  "valuation": "$143B"
+ },
+ {
+  "rank": 206,
+  "tier": "B",
+  "slug": "element-capital",
+  "name": "Element Capital",
+  "logo": "https://swetierlist.com/logos/sm/element-capital-management-12e68928.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "New York",
+  "valuation": "—"
+ },
+ {
+  "rank": 207,
   "tier": "B",
   "slug": "rippling",
   "name": "Rippling",
@@ -2299,51 +2277,18 @@
   "valuation": "$16.8B"
  },
  {
-  "rank": 210,
+  "rank": 208,
   "tier": "B",
-  "slug": "apollo-research",
-  "name": "Apollo Research",
-  "logo": "https://swetierlist.com/logos/sm/apollo-research-ai-8bebbc7f.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
- },
- {
-  "rank": 211,
-  "tier": "B",
-  "slug": "xr-trading",
-  "name": "XR Trading",
-  "logo": "https://swetierlist.com/logos/sm/xr-trading-1352dc28.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Chicago",
-  "valuation": "—"
- },
- {
-  "rank": 212,
-  "tier": "B",
-  "slug": "decart",
-  "name": "Decart",
-  "logo": "https://swetierlist.com/logos/sm/decart-ai-45fb2c10.webp",
-  "sector": "AI",
+  "slug": "mercury",
+  "name": "Mercury",
+  "logo": "https://swetierlist.com/logos/sm/mercuryhq-dc2939ad.webp",
+  "sector": "Fintech",
   "stage": "Growth",
   "based": "San Francisco",
-  "valuation": "$4B"
+  "valuation": "$5.2B"
  },
  {
-  "rank": 213,
-  "tier": "B",
-  "slug": "wise",
-  "name": "Wise",
-  "logo": "https://swetierlist.com/logos/sm/wiseaccount-403fc7cd.webp",
-  "sector": "Fintech",
-  "stage": "Public",
-  "based": "London",
-  "valuation": "$11.4B"
- },
- {
-  "rank": 214,
+  "rank": 209,
   "tier": "B",
   "slug": "duolingo",
   "name": "Duolingo",
@@ -2354,18 +2299,51 @@
   "valuation": "$7.6B"
  },
  {
-  "rank": 215,
+  "rank": 210,
   "tier": "B",
-  "slug": "textql",
-  "name": "TextQL",
-  "logo": "https://swetierlist.com/logos/sm/textql-b47a4c99.webp",
-  "sector": "Enterprise",
-  "stage": "Early",
-  "based": "New York",
+  "slug": "brevan-howard",
+  "name": "Brevan Howard",
+  "logo": "https://swetierlist.com/logos/sm/brevan-howard-3a18faab.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "London",
   "valuation": "—"
  },
  {
-  "rank": 216,
+  "rank": 211,
+  "tier": "B",
+  "slug": "decart",
+  "name": "Decart",
+  "logo": "https://swetierlist.com/logos/sm/decart-ai-45fb2c10.webp",
+  "sector": "AI",
+  "stage": "Growth",
+  "based": "San Francisco",
+  "valuation": "$4B"
+ },
+ {
+  "rank": 212,
+  "tier": "B",
+  "slug": "xr-trading",
+  "name": "XR Trading",
+  "logo": "https://swetierlist.com/logos/sm/xr-trading-1352dc28.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Chicago",
+  "valuation": "—"
+ },
+ {
+  "rank": 213,
+  "tier": "B",
+  "slug": "apollo-research",
+  "name": "Apollo Research",
+  "logo": "https://swetierlist.com/logos/sm/apollo-research-ai-8bebbc7f.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "London",
+  "valuation": "—"
+ },
+ {
+  "rank": 214,
   "tier": "B",
   "slug": "tesla",
   "name": "Tesla",
@@ -2376,7 +2354,7 @@
   "valuation": "$1.62T"
  },
  {
-  "rank": 217,
+  "rank": 215,
   "tier": "B",
   "slug": "oracle",
   "name": "Oracle",
@@ -2387,51 +2365,18 @@
   "valuation": "$304B"
  },
  {
-  "rank": 218,
+  "rank": 216,
   "tier": "B",
-  "slug": "marshall-wace",
-  "name": "Marshall Wace",
-  "logo": "https://swetierlist.com/logos/sm/marshall-wace-0d2c6da8.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
+  "slug": "textql",
+  "name": "TextQL",
+  "logo": "https://swetierlist.com/logos/sm/textql-b47a4c99.webp",
+  "sector": "Enterprise",
+  "stage": "Early",
+  "based": "New York",
   "valuation": "—"
  },
  {
-  "rank": 219,
-  "tier": "B",
-  "slug": "1x",
-  "name": "1X",
-  "logo": "https://swetierlist.com/logos/sm/1x-technologies-86f1731c.webp",
-  "sector": "Hardware",
-  "stage": "Private",
-  "based": "San Carlos",
-  "valuation": "—"
- },
- {
-  "rank": 220,
-  "tier": "B",
-  "slug": "skild-ai",
-  "name": "Skild AI",
-  "logo": "https://swetierlist.com/logos/sm/skildai-41ccdac7.webp",
-  "sector": "AI",
-  "stage": "Late stage",
-  "based": "Pittsburgh",
-  "valuation": "$14B"
- },
- {
-  "rank": 221,
-  "tier": "B",
-  "slug": "gensyn",
-  "name": "Gensyn",
-  "logo": "https://swetierlist.com/logos/sm/gensynai-ed652a06.webp",
-  "sector": "AI",
-  "stage": "Private",
-  "based": "Los Angeles",
-  "valuation": "—"
- },
- {
-  "rank": 222,
+  "rank": 217,
   "tier": "B",
   "slug": "melius",
   "name": "Melius",
@@ -2442,18 +2387,51 @@
   "valuation": "—"
  },
  {
-  "rank": 223,
+  "rank": 218,
   "tier": "B",
-  "slug": "qualcomm",
-  "name": "Qualcomm",
-  "logo": "https://swetierlist.com/logos/sm/qualcomm-406df3ec.webp",
-  "sector": "Hardware",
+  "slug": "wise",
+  "name": "Wise",
+  "logo": "https://swetierlist.com/logos/sm/wiseaccount-403fc7cd.webp",
+  "sector": "Fintech",
   "stage": "Public",
-  "based": "San Diego",
-  "valuation": "$173B"
+  "based": "London",
+  "valuation": "$11.4B"
  },
  {
-  "rank": 224,
+  "rank": 219,
+  "tier": "B",
+  "slug": "skild-ai",
+  "name": "Skild AI",
+  "logo": "https://swetierlist.com/logos/sm/skildai-41ccdac7.webp",
+  "sector": "AI",
+  "stage": "Late stage",
+  "based": "Pittsburgh",
+  "valuation": "$14B"
+ },
+ {
+  "rank": 220,
+  "tier": "B",
+  "slug": "marshall-wace",
+  "name": "Marshall Wace",
+  "logo": "https://swetierlist.com/logos/sm/marshall-wace-0d2c6da8.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "London",
+  "valuation": "—"
+ },
+ {
+  "rank": 221,
+  "tier": "B",
+  "slug": "the-trade-desk",
+  "name": "The Trade Desk",
+  "logo": "https://swetierlist.com/logos/sm/the-trade-desk-80e54888.webp",
+  "sector": "Enterprise",
+  "stage": "Public",
+  "based": "Ventura",
+  "valuation": "$7.1B"
+ },
+ {
+  "rank": 222,
   "tier": "B",
   "slug": "axiom",
   "name": "Axiom",
@@ -2464,15 +2442,37 @@
   "valuation": "—"
  },
  {
-  "rank": 225,
+  "rank": 223,
   "tier": "B",
-  "slug": "h-company",
-  "name": "H Company",
-  "logo": "https://swetierlist.com/logos/sm/h-company-ai-e5fdc50f.webp",
+  "slug": "1x",
+  "name": "1X",
+  "logo": "https://swetierlist.com/logos/sm/1x-technologies-86f1731c.webp",
+  "sector": "Hardware",
+  "stage": "Private",
+  "based": "San Carlos",
+  "valuation": "—"
+ },
+ {
+  "rank": 224,
+  "tier": "B",
+  "slug": "gensyn",
+  "name": "Gensyn",
+  "logo": "https://swetierlist.com/logos/sm/gensynai-ed652a06.webp",
   "sector": "AI",
   "stage": "Private",
-  "based": "Paris",
+  "based": "Los Angeles",
   "valuation": "—"
+ },
+ {
+  "rank": 225,
+  "tier": "B",
+  "slug": "qualcomm",
+  "name": "Qualcomm",
+  "logo": "https://swetierlist.com/logos/sm/qualcomm-406df3ec.webp",
+  "sector": "Hardware",
+  "stage": "Public",
+  "based": "San Diego",
+  "valuation": "$173B"
  },
  {
   "rank": 226,
@@ -2488,6 +2488,28 @@
  {
   "rank": 227,
   "tier": "B",
+  "slug": "discord",
+  "name": "Discord",
+  "logo": "https://swetierlist.com/logos/sm/discord-d887b21f.webp",
+  "sector": "Consumer",
+  "stage": "Late stage",
+  "based": "San Francisco",
+  "valuation": "$15B"
+ },
+ {
+  "rank": 228,
+  "tier": "B",
+  "slug": "winton",
+  "name": "Winton",
+  "logo": "https://swetierlist.com/logos/sm/winton-06ab3031.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "London",
+  "valuation": "—"
+ },
+ {
+  "rank": 229,
+  "tier": "B",
   "slug": "hudson-bay-capital",
   "name": "Hudson Bay Capital",
   "logo": "https://swetierlist.com/logos/sm/hudson-bay-capital-management-lp-ed658153.webp",
@@ -2497,18 +2519,18 @@
   "valuation": "—"
  },
  {
-  "rank": 228,
+  "rank": 230,
   "tier": "B",
-  "slug": "schonfeld",
-  "name": "Schonfeld",
-  "logo": "https://swetierlist.com/logos/sm/schonfeld-group-deb3efd2.webp",
-  "sector": "Trading",
+  "slug": "h-company",
+  "name": "H Company",
+  "logo": "https://swetierlist.com/logos/sm/h-company-ai-e5fdc50f.webp",
+  "sector": "AI",
   "stage": "Private",
-  "based": "New York",
+  "based": "Paris",
   "valuation": "—"
  },
  {
-  "rank": 229,
+  "rank": 231,
   "tier": "B",
   "slug": "openmind",
   "name": "OpenMind",
@@ -2516,28 +2538,6 @@
   "sector": "AI",
   "stage": "Private",
   "based": "San Francisco",
-  "valuation": "—"
- },
- {
-  "rank": 230,
-  "tier": "B",
-  "slug": "the-trade-desk",
-  "name": "The Trade Desk",
-  "logo": "https://swetierlist.com/logos/sm/the-trade-desk-80e54888.webp",
-  "sector": "Enterprise",
-  "stage": "Public",
-  "based": "Ventura",
-  "valuation": "$7.1B"
- },
- {
-  "rank": 231,
-  "tier": "B",
-  "slug": "winton",
-  "name": "Winton",
-  "logo": "https://swetierlist.com/logos/sm/winton-06ab3031.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
   "valuation": "—"
  },
  {
@@ -2554,71 +2554,16 @@
  {
   "rank": 233,
   "tier": "B",
-  "slug": "discord",
-  "name": "Discord",
-  "logo": "https://swetierlist.com/logos/sm/discord-d887b21f.webp",
-  "sector": "Consumer",
-  "stage": "Late stage",
-  "based": "San Francisco",
-  "valuation": "$15B"
- },
- {
-  "rank": 234,
-  "tier": "B",
-  "slug": "nintendo",
-  "name": "Nintendo",
-  "logo": "https://swetierlist.com/logos/sm/nintendo-5b62cdb4.webp",
-  "sector": "Gaming",
-  "stage": "Public",
-  "based": "Redmond",
-  "valuation": "$62.8B"
- },
- {
-  "rank": 235,
-  "tier": "B",
-  "slug": "intuit",
-  "name": "Intuit",
-  "logo": "https://swetierlist.com/logos/sm/intuit-0e9c3cae.webp",
-  "sector": "Enterprise",
-  "stage": "Public",
-  "based": "Mountain View",
-  "valuation": "$72.9B"
- },
- {
-  "rank": 236,
-  "tier": "B",
-  "slug": "biohub",
-  "name": "Biohub",
-  "logo": "https://swetierlist.com/logos/sm/cz-biohub-306f6ac8.webp",
-  "sector": "Health & Bio",
+  "slug": "schonfeld",
+  "name": "Schonfeld",
+  "logo": "https://swetierlist.com/logos/sm/schonfeld-group-deb3efd2.webp",
+  "sector": "Trading",
   "stage": "Private",
-  "based": "Redwood City",
+  "based": "New York",
   "valuation": "—"
  },
  {
-  "rank": 237,
-  "tier": "B",
-  "slug": "servicenow",
-  "name": "ServiceNow",
-  "logo": "https://swetierlist.com/logos/sm/servicenow-8d664923.webp",
-  "sector": "Enterprise",
-  "stage": "Public",
-  "based": "Santa Clara",
-  "valuation": "$87.7B"
- },
- {
-  "rank": 238,
-  "tier": "B",
-  "slug": "kernel",
-  "name": "Kernel",
-  "logo": "https://swetierlist.com/logos/sm/trykernel-53481404.webp",
-  "sector": "Developer Tools",
-  "stage": "Early",
-  "based": "San Francisco",
-  "valuation": "$600M"
- },
- {
-  "rank": 239,
+  "rank": 234,
   "tier": "B",
   "slug": "sigma",
   "name": "Sigma",
@@ -2629,29 +2574,62 @@
   "valuation": "$3B"
  },
  {
-  "rank": 240,
+  "rank": 235,
   "tier": "B",
-  "slug": "composio",
-  "name": "Composio",
-  "logo": "https://swetierlist.com/logos/sm/composiohq-9e6b27d1.webp",
-  "sector": "Developer Tools",
-  "stage": "Early",
-  "based": "San Francisco",
-  "valuation": "—"
+  "slug": "nintendo",
+  "name": "Nintendo",
+  "logo": "https://swetierlist.com/logos/sm/nintendo-5b62cdb4.webp",
+  "sector": "Gaming",
+  "stage": "Public",
+  "based": "Redmond",
+  "valuation": "$62.8B"
  },
  {
-  "rank": 241,
+  "rank": 236,
   "tier": "B",
-  "slug": "kyutai",
-  "name": "Kyutai",
-  "logo": "https://swetierlist.com/logos/sm/kyutai-labs-133f84a1.webp",
-  "sector": "AI",
+  "slug": "intuit",
+  "name": "Intuit",
+  "logo": "https://swetierlist.com/logos/sm/intuit-0e9c3cae.webp",
+  "sector": "Enterprise",
+  "stage": "Public",
+  "based": "Mountain View",
+  "valuation": "$72.9B"
+ },
+ {
+  "rank": 237,
+  "tier": "B",
+  "slug": "biohub",
+  "name": "Biohub",
+  "logo": "https://swetierlist.com/logos/sm/cz-biohub-306f6ac8.webp",
+  "sector": "Health & Bio",
   "stage": "Private",
-  "based": "Paris",
+  "based": "Redwood City",
   "valuation": "—"
  },
  {
-  "rank": 242,
+  "rank": 238,
+  "tier": "B",
+  "slug": "servicenow",
+  "name": "ServiceNow",
+  "logo": "https://swetierlist.com/logos/sm/servicenow-8d664923.webp",
+  "sector": "Enterprise",
+  "stage": "Public",
+  "based": "Santa Clara",
+  "valuation": "$87.7B"
+ },
+ {
+  "rank": 239,
+  "tier": "B",
+  "slug": "dymon-asia",
+  "name": "Dymon Asia",
+  "logo": "https://swetierlist.com/logos/sm/dymon-asia-capital-c3445d55.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Singapore",
+  "valuation": "—"
+ },
+ {
+  "rank": 240,
   "tier": "B",
   "slug": "tessl",
   "name": "Tessl",
@@ -2662,7 +2640,7 @@
   "valuation": "—"
  },
  {
-  "rank": 243,
+  "rank": 241,
   "tier": "B",
   "slug": "okta",
   "name": "Okta",
@@ -2673,26 +2651,48 @@
   "valuation": "$40B"
  },
  {
+  "rank": 242,
+  "tier": "B",
+  "slug": "kyutai",
+  "name": "Kyutai",
+  "logo": "https://swetierlist.com/logos/sm/kyutai-labs-133f84a1.webp",
+  "sector": "AI",
+  "stage": "Private",
+  "based": "Paris",
+  "valuation": "—"
+ },
+ {
+  "rank": 243,
+  "tier": "B",
+  "slug": "kernel",
+  "name": "Kernel",
+  "logo": "https://swetierlist.com/logos/sm/trykernel-53481404.webp",
+  "sector": "Developer Tools",
+  "stage": "Early",
+  "based": "San Francisco",
+  "valuation": "$600M"
+ },
+ {
   "rank": 244,
   "tier": "B",
-  "slug": "tudor-investment-corporation",
-  "name": "Tudor Investment Corporation",
-  "logo": "https://swetierlist.com/logos/sm/official-tudor-investment-corporation-8dfb36d3.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Greenwich",
+  "slug": "composio",
+  "name": "Composio",
+  "logo": "https://swetierlist.com/logos/sm/composiohq-9e6b27d1.webp",
+  "sector": "Developer Tools",
+  "stage": "Early",
+  "based": "San Francisco",
   "valuation": "—"
  },
  {
   "rank": 245,
   "tier": "B",
-  "slug": "dymon-asia",
-  "name": "Dymon Asia",
-  "logo": "https://swetierlist.com/logos/sm/dymon-asia-capital-c3445d55.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "Singapore",
-  "valuation": "—"
+  "slug": "dropbox",
+  "name": "Dropbox",
+  "logo": "https://swetierlist.com/logos/sm/dropbox-1f03f4d1.webp",
+  "sector": "Enterprise",
+  "stage": "Public",
+  "based": "San Francisco",
+  "valuation": "$8.2B"
  },
  {
   "rank": 246,
@@ -2708,16 +2708,27 @@
  {
   "rank": 247,
   "tier": "B",
-  "slug": "dropbox",
-  "name": "Dropbox",
-  "logo": "https://swetierlist.com/logos/sm/dropbox-1f03f4d1.webp",
-  "sector": "Enterprise",
-  "stage": "Public",
-  "based": "San Francisco",
-  "valuation": "$8.2B"
+  "slug": "tudor-investment-corporation",
+  "name": "Tudor Investment Corporation",
+  "logo": "https://swetierlist.com/logos/sm/official-tudor-investment-corporation-8dfb36d3.webp",
+  "sector": "Trading",
+  "stage": "Private",
+  "based": "Greenwich",
+  "valuation": "—"
  },
  {
   "rank": 248,
+  "tier": "B",
+  "slug": "flashbots",
+  "name": "Flashbots",
+  "logo": "https://swetierlist.com/logos/sm/flashbots-bbeb82af.webp",
+  "sector": "Fintech",
+  "stage": "Growth",
+  "based": "Remote",
+  "valuation": "—"
+ },
+ {
+  "rank": 249,
   "tier": "B",
   "slug": "electronic-arts",
   "name": "Electronic Arts",
@@ -2728,7 +2739,7 @@
   "valuation": "$55B"
  },
  {
-  "rank": 249,
+  "rank": 250,
   "tier": "B",
   "slug": "capital-one",
   "name": "Capital One",
@@ -2737,16 +2748,5 @@
   "stage": "Public",
   "based": "McLean",
   "valuation": "$107B"
- },
- {
-  "rank": 250,
-  "tier": "B",
-  "slug": "maven-securities",
-  "name": "Maven Securities",
-  "logo": "https://swetierlist.com/logos/sm/maven-securities-04a9bbdf.webp",
-  "sector": "Trading",
-  "stage": "Private",
-  "based": "London",
-  "valuation": "—"
  }
 ]
